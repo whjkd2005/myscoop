@@ -1,0 +1,24 @@
+{
+    "version": "2.6.1",
+    "description": "澜音是一个跨平台的音乐播放器应用，支持基于合规插件获取公开音乐信息与播放功能",
+    "homepage": "https://github.com/timeshiftsauce/CeruMusic",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/timeshiftsauce/CeruMusic/releases/download/v2.6.1/ceru-music-2.6.1-win-x64-setup.exe#/dl.7z",
+    "pre_install": [
+        "$archive = Join-Path $dir '$PLUGINSDIR\\app-64.7z'",
+        "if (!(Test-Path $archive)) { abort '找不到内部应用压缩包 app-64.7z' }",
+        "Expand-7zipArchive -Path $archive -DestinationPath $dir -Removal",
+        "Remove-Item -LiteralPath @((Join-Path $dir '$PLUGINSDIR'), (Join-Path $dir '$R0'), (Join-Path $dir 'uninstallerIcon.ico'), (Join-Path $dir '[NSIS].nsi'), (Join-Path $dir '[LICENSE].txt'), (Join-Path $dir 'resources\\cmpl.ico')) -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
+    "bin": "ceru-music.exe",
+    "shortcuts": [
+        [
+            "ceru-music.exe",
+            "澜音播放器"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/timeshiftsauce/CeruMusic/releases/download/v$version/ceru-music-$version-win-x64-setup.exe#/dl.7z"
+    }
+}
