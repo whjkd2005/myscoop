@@ -4,10 +4,29 @@
     "homepage": "https://github.com/cumany/Morz",
     "license": "Freeware",
     "url": "https://github.com/cumany/Morz/releases/download/v0.1.6/Morz_0.1.6_x64-setup.exe",
-    "bin": "Morz.exe",
+    "hash": "06a79cea45eb1dad580172d12e773b0f1af2e32cf16f7e8f512b2b0b07d415ee",
+    "pre_install": [
+        "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
+        "if (-not $installer) { throw 'Morz NSIS installer not found.' }",
+        "$extractDir = Join-Path $dir 'extracted'",
+        "New-Item -ItemType Directory -Path $extractDir -Force | Out-Null",
+        "7z x $installer.FullName \"-o$extractDir\" -y | Out-Null",
+        "if ($LASTEXITCODE -ne 0) { throw 'Failed to extract Morz NSIS installer.' }",
+        "$exe = Join-Path $extractDir 'morz.exe'",
+        "if (-not (Test-Path $exe)) { throw 'morz.exe not found in extracted installer.' }",
+        "Move-Item $exe $dir -Force",
+        "Remove-Item $extractDir -Recurse -Force",
+        "Remove-Item $installer.FullName -Force"
+    ],
+    "bin": [
+        [
+            "morz.exe",
+            "morz"
+        ]
+    ],
     "shortcuts": [
         [
-            "Morz.exe",
+            "morz.exe",
             "Morz"
         ]
     ],
