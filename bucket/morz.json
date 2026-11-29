@@ -1,0 +1,20 @@
+{
+    "version": "0.1.6",
+    "description": "Markdown knowledge management editor with bidirectional links and knowledge graph",
+    "homepage": "https://github.com/cumany/Morz",
+    "license": "Freeware",
+    "url": "https://github.com/cumany/Morz/releases/download/v0.1.6/Morz_0.1.6_x64-setup.exe",
+    "bin": "Morz.exe",
+    "shortcuts": [
+        [
+            "Morz.exe",
+            "Morz"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/cumany/Morz"
+    },
+    "autoupdate": {
+        "url": "https://github.com/cumany/Morz/releases/download/v$version/Morz_$version_x64-setup.exe"
+    }
+}
