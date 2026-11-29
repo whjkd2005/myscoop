@@ -1,11 +1,11 @@
 {
-  "version": "0.4.43",
+  "version": "0.4.44",
   "description": "Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP",
   "homepage": "https://github.com/t8y2/motty",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/t8y2/motty/releases/download/v0.4.43/motty-0.4.43-windows-amd64.zip",
+      "url": "https://github.com/t8y2/motty/releases/download/v0.4.44/motty-0.4.44-windows-amd64.zip",
       "hash": ""
     }
   },
