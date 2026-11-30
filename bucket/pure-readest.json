@@ -11,10 +11,10 @@
         }
     },
     "pre_install": [
-        "7z x \"$dir\\pure-readest_0.0.6_x64-setup.exe\" -o\"$dir\\extract\" -y",
+        "7z x \"$dir\\pure-readest_$version_x64-setup.exe\" -o\"$dir\\extract\" -y",
         "Copy-Item \"$dir\\extract\\pure-readest.exe\" \"$dir\\pure-readest.exe\" -Force",
         "Remove-Item \"$dir\\extract\" -Recurse -Force",
-        "Remove-Item \"$dir\\pure-readest_0.0.6_x64-setup.exe\" -Force"
+        "Remove-Item \"$dir\\pure-readest_$version_x64-setup.exe\" -Force"
     ],
     "bin": "pure-readest.exe",
     "shortcuts": [
