@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "一款简洁而精致的多平台桌面音乐播放器",
   "homepage": "https://github.com/SPlayer-Dev/SPlayer-Next",
   "license": "AGPL-3.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.0/SPlayer-Next-1.2.0-x64-portable.exe#/dl.7z"
+      "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-x64-portable.exe#/dl.7z"
     }
   },
   "extract_dir": "$PLUGINSDIR",
