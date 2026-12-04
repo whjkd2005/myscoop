@@ -3,7 +3,7 @@
     "description": "mpv-Yaozhi 高画质中文交互整合版 mpv 播放器",
     "homepage": "https://github.com/Yaozhil/mpv-Yaozhi",
     "license": "MIT",
-    "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi（1.1.7-2）/Yaoplayer-1.1.7-2.7z",
+    "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/YaoPlayer（1.1.7-2）/Yaoplayer-1.1.7-2.7z",
     "extract_dir": "Yaoplayer-1.1.7-2",
     "shortcuts": [
         ["Yaoplayer.exe", "Yaoplayer"]
@@ -12,7 +12,7 @@
         "github": "https://github.com/Yaozhil/mpv-Yaozhi"
     },
     "autoupdate": {
-        "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi-($version)/Yaoplayer-$version.7z",
+        "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi-（$version）/Yaoplayer-$version.7z",
         "extract_dir": "Yaoplayer-$version"
     }
 }
