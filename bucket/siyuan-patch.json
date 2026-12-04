@@ -12,8 +12,7 @@
     "Remove-Item -R -Path $dir\\resources",
     "Move-Item $dir\\`$PLUGINSDIR\\siyuan\\* $dir -force",
     "Remove-Item -R -Path $dir\\`$PLUGINSDIR"
-  ],
-  "persist": "UserData",
+  ],  
   "bin": "SiYuan.exe",
   "shortcuts": [
     [
