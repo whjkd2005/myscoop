@@ -4,6 +4,7 @@
     "homepage": "https://github.com/SPlayer-Dev/SPlayer-Next",
     "license": "AGPL-3.0",
     "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-x64-portable.zip",
+    "persist": "UserData",
     "bin": "SPlayer-Next.exe",
     "shortcuts": [
         [
