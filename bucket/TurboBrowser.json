@@ -1,5 +1,5 @@
 {
-  "version": "158.0.8127.89",
+  "version": "158.0.8127.91",
   "description": "Turbo Browser",
   "homepage": "https://github.com/tbrowser/Turbo-Browser",
   "license": {
@@ -8,7 +8,7 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.89/Turbo_158.0.8127.89_portable.7z",
+      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.91/Turbo_158.0.8127.91_portable.7z",
       "hash": ""
     }
   },
