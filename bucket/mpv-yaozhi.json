@@ -4,7 +4,7 @@
     "homepage": "https://github.com/Yaozhil/mpv-Yaozhi",
     "license": "MIT",
     "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/YaoPlayer%EF%BC%881.1.7-2%EF%BC%89/Yaoplayer-1.1.7-2.7z",
-    "extract_dir": "Yaoplayer-1.1.7-2",
+    "extract_dir": "Yaoplayer-1.1.7-2-公开版",
     "shortcuts": [
         [
             "Yaoplayer.exe",
