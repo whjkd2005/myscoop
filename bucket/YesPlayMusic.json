@@ -16,7 +16,7 @@
             "YesPlayMusic"
         ]
     ],
-    "notes": "仅提供 64 位 Windows 版本；Windows on ARM 设备请从官方 Release 获取 arm64 便携包。",
+    "notes": "仅提供 64 位 Windows 版本；Windows on ARM 设备请从官方 Release 获取 arm64 便携包。用户数据保存在 %APPDATA%\\YesPlayMusic（设置与插件）和 %LOCALAPPDATA%\\YesPlayMusic\\Cache（缓存），均在 Scoop 安装目录之外，更新/重装不会清除，无需 persist。",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
