@@ -1,22 +1,23 @@
 {
     "version": "3.1.1",
-    "description": "跨平台本地音乐播放器，支持插件扩展及 MCP 服务",
+    "description": "高颜值的第三方网易云音乐播放器",
     "homepage": "https://github.com/qier222/YesPlayMusic",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip"
+            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip",
+            "hash": "c866fa8c3dba8a27dcf70b892357df9afc6bb657d5c46536f5295719f535da53"
         }
     },
+    "bin": "YesPlayMusic.exe",
     "shortcuts": [
         [
             "YesPlayMusic.exe",
             "YesPlayMusic"
         ]
     ],
-    "checkver": {
-        "github": "https://github.com/qier222/YesPlayMusic"
-    },
+    "notes": "仅提供 64 位 Windows 版本；Windows on ARM 设备请从官方 Release 获取 arm64 便携包。",
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
