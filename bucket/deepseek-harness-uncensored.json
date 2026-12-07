@@ -1,0 +1,35 @@
+{
+    "version": "2026.12.07.0",
+    "description": "DeepSeek Harness Uncensored（DSHU）：基于 DeepSeek Harness 的桌面智能体工作台（内置破甲提示词，含软件开发 / 网络安全 / 逆向 / 写作模式）",
+    "homepage": "https://github.com/Water-Run/deepseek-harness-uncensored",
+    "license": "GPL-3.0-or-later",
+    "notes": [
+        "免安装式：本包把官方 NSIS 安装器按 7z 解开，安装目录即程序目录，exe 直接运行。",
+        "用户数据默认在 %USERPROFILE%\\.dsh-uncensored（可用环境变量 DSH_UNCENSORED_HOME 换位置），不在安装目录。",
+        "应用内置 electron-updater 自动更新（resources\\app-update.yml）；用 Scoop 管版本时建议关闭应用内自动更新，改由 `scoop update dshu`。",
+        "体积较大：安装包约 458 MB，解包后约 1.6 GB，内含内置 Node / pnpm / Python 运行时。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/download/v2026.12.07.0/DSHU-2026.12.07.0-win-x64.exe#/dl.7z",
+            "hash": "384953d8eabc162e48c72e44367141d92ad91060a5d856f003d92c11f92c8a08",
+            "bin": "DeepSeek Harness Uncensored.exe",
+            "shortcuts": [
+                [
+                    "DeepSeek Harness Uncensored.exe",
+                    "DeepSeek Harness Uncensored"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Water-Run/deepseek-harness-uncensored"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/download/v$version/DSHU-$version-win-x64.exe#/dl.7z"
+            }
+        }
+    }
+}
