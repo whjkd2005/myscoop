@@ -1,0 +1,31 @@
+{
+    "version": "0.7.1",
+    "description": "A fast replacement for the Windows Task Manager, with a live meter in the taskbar",
+    "homepage": "https://github.com/dofastted/rtm",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dofastted/rtm/releases/download/v0.7.1/rtm-0.7.1-windows-x64-portable.zip",
+            "hash": "b7ffd06f3b2163bb6747007c2e6769dcb65b88c7e6077ac2d5823f8af89b8470"
+        }
+    },
+    "bin": "rtm.exe",
+    "shortcuts": [
+        [
+            "rtm.exe",
+            "Rust Task Manager"
+        ]
+    ],
+    "notes": "Settings and history are kept in %APPDATA%\\RustTaskManager (not touched by updates). To replace Task Manager, run 'rtm --install' (needs admin approval). Update with: scoop update rtm",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/dofastted/rtm/releases/download/v$version/rtm-$version-windows-x64-portable.zip",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}
