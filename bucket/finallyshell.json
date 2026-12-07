@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "原生 SSH/SFTP 桌面客户端，采用类似 FinalShell 的布局",
   "homepage": "https://github.com/TooonyChen/finallyshell",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/TooonyChen/finallyshell/releases/download/v0.5.0/finallyshell-0.5.0-windows-amd64.zip"
+      "url": "https://github.com/TooonyChen/finallyshell/releases/download/v0.6.0/finallyshell-0.6.0-windows-amd64.zip"
     }
   },
   "persist": [
