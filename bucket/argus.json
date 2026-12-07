@@ -1,0 +1,38 @@
+{
+    "version": "0.7.0",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "homepage": "https://argustask.com",
+    "license": "AGPL-3.0-or-later",
+    "notes": [
+        "免安装版（portable）：单文件直接运行，与安装版共用设置与历史（%APPDATA%\\dev.argus.taskmanager、%LOCALAPPDATA%\\dev.argus.taskmanager）。",
+        "免安装版不支持应用内/自动更新，升级请用 `scoop update argus`。",
+        "接管系统任务管理器、后台特权服务等功能需安装版（Argus_<版本>_x64-setup.exe）。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.7.0/Argus_0.7.0_x64.exe#/Argus.exe",
+            "hash": "aab5684c060dbc1b5c0b484f1f2ffd3f479a34a2e5abd0d725035f9f32ccd4a6",
+            "bin": "Argus.exe",
+            "shortcuts": [
+                [
+                    "Argus.exe",
+                    "Argus"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Ray-lea/Argus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS.txt",
+                    "regex": "([a-fA-F0-9]{64})\\s+Argus_$version_x64\\.exe"
+                }
+            }
+        }
+    }
+}
