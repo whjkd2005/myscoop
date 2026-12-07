@@ -1,0 +1,41 @@
+{
+    "version": "0.2.3",
+    "description": "语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地）",
+    "homepage": "https://yuyue-read.airhost.site/",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "绿色免安装版：解包即用，Yuyue.exe 直接运行（Windows 10 1809+ / Windows 11）。",
+        "数据保存在 %LOCALAPPDATA%\\Yuyue（书籍、笔记、进度；API Key 与网盘密码经 Windows DPAPI 加密），不在安装目录。",
+        "官方未做代码签名，首次运行若遇 SmartScreen 提示，点「更多信息 → 仍要运行」。",
+        "应用内置自动更新（windows-update-x64.json）；用 Scoop 管版本时建议关闭应用内自动更新，改用 `scoop update yuyue`。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/inokoru/yuyue/releases/download/v0.2.3/Yuyue-0.2.3-windows-x64.zip",
+            "hash": "5649b0dd2982c2b19ab58e37050fb54421cb06ae5a0286144a307ec80b68740a",
+            "extract_dir": "Yuyue-0.2.3-windows-x64",
+            "bin": "Yuyue.exe",
+            "shortcuts": [
+                [
+                    "Yuyue.exe",
+                    "语阅"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/inokoru/yuyue"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/inokoru/yuyue/releases/download/v$version/Yuyue-$version-windows-x64.zip",
+                "extract_dir": "Yuyue-$version-windows-x64",
+                "hash": {
+                    "url": "https://github.com/inokoru/yuyue/releases/download/v$version/SHA256SUMS-windows-x64.txt",
+                    "regex": "([a-fA-F0-9]{64})\\s+Yuyue-$version-windows-x64\\.zip"
+                }
+            }
+        }
+    }
+}
