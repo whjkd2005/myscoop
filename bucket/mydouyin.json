@@ -1,0 +1,34 @@
+{
+    "version": "0.2.93",
+    "description": "开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式）",
+    "homepage": "https://mydouyin.pages.dev/",
+    "license": "Apache-2.0",
+    "notes": [
+        "免安装版：单文件 exe，直接运行；登录态、设置与历史保存在 %APPDATA% 下（Douyin、mydouyin 等目录），不写入安装目录。",
+        "应用自带签名增量更新且默认开启；用 Scoop 管版本时建议在设置里关闭应用内自动更新，改由 `scoop update mydouyin` 升级。",
+        "红果短剧为 HEVC/H.265 视频，缺 HEVC 解码器时可在应用内「一键安装」微软官方 HEVC 视频扩展。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.2.93/MyDouyin.exe",
+            "hash": "d50dade6ca72915508397f632f58efc561b5ca2d28b1dab2f30795a72c22f57b",
+            "bin": "MyDouyin.exe",
+            "shortcuts": [
+                [
+                    "MyDouyin.exe",
+                    "MyDouyin"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/margbug01/MyDouyin"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/margbug01/MyDouyin/releases/download/v$version/MyDouyin.exe"
+            }
+        }
+    }
+}
