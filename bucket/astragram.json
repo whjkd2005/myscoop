@@ -1,32 +1,32 @@
 {
-    "version": "7.5.1.2",
-    "description": "An enhanced version of a modern and aesthetically pleasing Telegram client",
-    "homepage": "https://github.com/Kindness-Net/AstraGram-Desktop",
-    "license": "GPL-3.0-or-later",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.1.2/AstraGram-v7.5.1.2-win-x64.zip",
-            "hash": "3ccc087720b83c56f2b2aeb5fd95e84bab508116beb3979988279311ed80ecbf"
-        }
-    },
-    "bin": "AstraGram.exe",
-    "shortcuts": [
-        [
-            "AstraGram.exe",
-            "AstraGram"
-        ]
-    ],
-    "persist": "tdata",
-    "notes": [
-        "Data (account, chats, settings) lives in the 'tdata' folder next to the executable and is persisted across updates.",
-        "The app ships its own updater; turn off auto-update in Settings so Scoop stays in charge of versions."
-    ],
-    "checkver": "github",
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v$version/AstraGram-v$version-win-x64.zip"
-            }
-        }
+  "version": "7.5.1.3",
+  "description": "An enhanced version of a modern and aesthetically pleasing Telegram client",
+  "homepage": "https://github.com/Kindness-Net/AstraGram-Desktop",
+  "license": "GPL-3.0-or-later",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.1.3/AstraGram-v7.5.1.3-win-x64.zip",
+      "hash": "3ccc087720b83c56f2b2aeb5fd95e84bab508116beb3979988279311ed80ecbf"
     }
+  },
+  "bin": "AstraGram.exe",
+  "shortcuts": [
+    [
+      "AstraGram.exe",
+      "AstraGram"
+    ]
+  ],
+  "persist": "tdata",
+  "notes": [
+    "Data (account, chats, settings) lives in the 'tdata' folder next to the executable and is persisted across updates.",
+    "The app ships its own updater; turn off auto-update in Settings so Scoop stays in charge of versions."
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v$version/AstraGram-v$version-win-x64.zip"
+      }
+    }
+  }
 }
