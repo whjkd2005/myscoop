@@ -1,11 +1,11 @@
 {
-  "version": "0.12.0",
+  "version": "0.12.1",
   "description": "A file explorer for Windows that never freezes. GPU-rendered, written in Rust",
   "homepage": "https://github.com/Koimsurai/Arke",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.12.0/arke-0.12.0.exe#/arke.exe",
+      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.12.1/arke-0.12.1.exe#/arke.exe",
       "hash": "6dcf0cdea8b5e737d18a535c1ed1ce9a4e568926e33b2078e3db3dcaba6ff7ed"
     }
   },

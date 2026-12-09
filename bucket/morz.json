@@ -1,9 +1,9 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "description": "Markdown knowledge management editor with bidirectional links and knowledge graph",
   "homepage": "https://github.com/cumany/Morz",
   "license": "Freeware",
-  "url": "https://github.com/cumany/Morz/releases/download/v0.1.14/Morz_0.1.14_x64-setup.exe",
+  "url": "https://github.com/cumany/Morz/releases/download/v0.1.15/Morz_0.1.15_x64-setup.exe",
   "hash": "",
   "pre_install": [
     "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
