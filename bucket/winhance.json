@@ -1,5 +1,5 @@
 {
-  "version": "26.11.27",
+  "version": "26.12.09",
   "description": "Windows debloat, optimization and customization utility",
   "homepage": "https://github.com/memstechtips/Winhance",
   "license": {
@@ -8,7 +8,7 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.11.27/Winhance.Installer.exe",
+      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.12.09/Winhance.Installer.exe",
       "hash": ""
     }
   },
