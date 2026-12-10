@@ -1,0 +1,35 @@
+{
+    "version": "0.9.0",
+    "description": "BiliFlow（bilibili-downloader）：B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕与弹幕（Python + PySide6）",
+    "homepage": "https://1008.si/",
+    "license": "MIT",
+    "notes": [
+        "full 便携包：内置最小 LGPL FFmpeg 与直播录制引擎（ffmpeg.exe / biliflow-recorder.exe），无需另装 Python 或 FFmpeg。",
+        "配置与任务记录保存在 %APPDATA%\\BiliFlow，用户媒体文件按设置里的下载目录存放，都不在安装目录。",
+        "应用内置更新（biliflow-updater.exe）会就地重写安装目录；用 Scoop 管版本时建议在设置里关闭自动更新，改用 `scoop update bilibili-downloader`。",
+        "按需省略了 hash；如需校验可比对上游 Release 里的 SHA256SUMS.txt。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/itsVicOC/bilibili-downloader/releases/download/v0.9.0/BilibiliDownloader-Windows-full-v0.9.0.zip",
+            "extract_dir": "BilibiliDownloader",
+            "bin": "BilibiliDownloader.exe",
+            "shortcuts": [
+                [
+                    "BilibiliDownloader.exe",
+                    "BiliFlow"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/itsVicOC/bilibili-downloader"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/itsVicOC/bilibili-downloader/releases/download/v$version/BilibiliDownloader-Windows-full-v$version.zip"
+            }
+        }
+    }
+}
