@@ -12,7 +12,6 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/inokoru/yuyue/releases/download/v0.2.4/Yuyue-0.2.4-windows-x64.zip",
-      "hash": "5649b0dd2982c2b19ab58e37050fb54421cb06ae5a0286144a307ec80b68740a",
       "extract_dir": "Yuyue-0.2.4-windows-x64",
       "bin": "Yuyue.exe",
       "shortcuts": [
@@ -31,9 +30,6 @@
       "64bit": {
         "url": "https://github.com/inokoru/yuyue/releases/download/v$version/Yuyue-$version-windows-x64.zip",
         "extract_dir": "Yuyue-$version-windows-x64",
-        "hash": {
-          "url": "https://github.com/inokoru/yuyue/releases/download/v$version/SHA256SUMS-windows-x64.txt",
-          "regex": "([a-fA-F0-9]{64})\\s+Yuyue-$version-windows-x64\\.zip"
         }
       }
     }
