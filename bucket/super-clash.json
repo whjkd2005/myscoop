@@ -1,40 +1,40 @@
 {
-    "version": "1.6.9",
-    "description": "Super Clash：基于 Clash Verge Rev 与 Mihomo 内核的桌面分流客户端，可按应用与网站指定各自的网络出口（Tauri + Rust）",
-    "homepage": "https://github.com/alexkwok213/super-clash",
-    "license": "GPL-3.0-only",
-    "notes": [
-        "便携化安装：解包官方 NSIS 安装器，不写注册表、不注册卸载项，卸载就是删目录。",
-        "配置与订阅保存在 %APPDATA%\\io.github.superclash.desktop，跨版本升级不会丢。",
-        "开启 TUN 模式需要在应用内以管理员权限运行内置的 super-clash-service 安装程序。",
-        "依赖 WebView2 Runtime（Windows 10 1803+ 与 Windows 11 一般已自带）；首次运行若提示缺失，请装 Microsoft Edge WebView2 Runtime。",
-        "按本桶策略省略 hash；需要校验可比对上游 Release 资产摘要。"
-    ],
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/alexkwok213/super-clash/releases/download/super-clash-1.6.9/Super.Clash_1.6.9_x64-setup.exe#/dl.7z"
-        }
-    },
-    "bin": "super-clash.exe",
-    "shortcuts": [
-        [
-            "super-clash.exe",
-            "Super Clash"
-        ]
-    ],
-    "post_install": [
-        "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue",
-        "Remove-Item -LiteralPath \"$dir\\`$TEMP\" -Recurse -Force -ErrorAction SilentlyContinue"
-    ],
-    "checkver": {
-        "github": "https://github.com/alexkwok213/super-clash",
-        "re": "super-clash-([\\d.]+)"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/alexkwok213/super-clash/releases/download/super-clash-$version/Super.Clash_$version_x64-setup.exe#/dl.7z"
-            }
-        }
+  "version": "1.7.0",
+  "description": "Super Clash：基于 Clash Verge Rev 与 Mihomo 内核的桌面分流客户端，可按应用与网站指定各自的网络出口（Tauri + Rust）",
+  "homepage": "https://github.com/alexkwok213/super-clash",
+  "license": "GPL-3.0-only",
+  "notes": [
+    "便携化安装：解包官方 NSIS 安装器，不写注册表、不注册卸载项，卸载就是删目录。",
+    "配置与订阅保存在 %APPDATA%\\io.github.superclash.desktop，跨版本升级不会丢。",
+    "开启 TUN 模式需要在应用内以管理员权限运行内置的 super-clash-service 安装程序。",
+    "依赖 WebView2 Runtime（Windows 10 1803+ 与 Windows 11 一般已自带）；首次运行若提示缺失，请装 Microsoft Edge WebView2 Runtime。",
+    "按本桶策略省略 hash；需要校验可比对上游 Release 资产摘要。"
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/alexkwok213/super-clash/releases/download/super-clash-1.7.0/Super.Clash_1.7.0_x64-setup.exe#/dl.7z"
     }
+  },
+  "bin": "super-clash.exe",
+  "shortcuts": [
+    [
+      "super-clash.exe",
+      "Super Clash"
+    ]
+  ],
+  "post_install": [
+    "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "Remove-Item -LiteralPath \"$dir\\`$TEMP\" -Recurse -Force -ErrorAction SilentlyContinue"
+  ],
+  "checkver": {
+    "github": "https://github.com/alexkwok213/super-clash",
+    "re": "super-clash-([\\d.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/alexkwok213/super-clash/releases/download/super-clash-$version/Super.Clash_$version_x64-setup.exe#/dl.7z"
+      }
+    }
+  }
 }

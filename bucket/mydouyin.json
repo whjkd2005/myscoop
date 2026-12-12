@@ -1,5 +1,5 @@
 {
-  "version": "0.3.8",
+  "version": "0.3.10",
   "description": "开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式）",
   "homepage": "https://mydouyin.pages.dev/",
   "license": "Apache-2.0",
@@ -10,7 +10,7 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.8/MyDouyin.exe",
+      "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/MyDouyin.exe",
       "hash": "d50dade6ca72915508397f632f58efc561b5ca2d28b1dab2f30795a72c22f57b",
       "bin": "MyDouyin.exe",
       "shortcuts": [
