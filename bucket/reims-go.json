@@ -1,0 +1,37 @@
+{
+    "version": "0.3.0",
+    "description": "Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu）",
+    "homepage": "https://reims.dev/en",
+    "license": "Apache-2.0",
+    "notes": [
+        "免安装便携：官方发行包是单文件 Wails 程序，下载后直接运行。",
+        "首次启动先选数据目录并安装运行时；数据目录默认放在 D 盘的 reims-go-data 文件夹（无 D 盘时放到用户主目录下的 reims-go-data），也可用环境变量 REIMS_GO_DATA_ROOT 指定；引导信息在 %APPDATA%\\reims-go\\location.json，均不在安装目录，故无需 persist。",
+        "运行要求：64 位 Windows 10/11、BIOS 开启虚拟化、支持 Vulkan 的独立显卡（推荐 NVIDIA RTX）、≥16 GB 内存、非系统盘 ≥150 GB 可用空间；依赖 WebView2 运行时。",
+        "自带 CLI：reims-go doctor / runtime fetch / vm start 等。",
+        "应用内置自更新会就地替换 exe；用 Scoop 管版本时建议关闭应用内自动更新，改用 `scoop update reims-go`。",
+        "按本桶策略省略 hash；可用上游 Release 的 SHA256SUMS.txt 校验。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.3.0/reims-go-v0.3.0-windows-amd64.exe#/reims-go.exe"
+        }
+    },
+    "bin": "reims-go.exe",
+    "shortcuts": [
+        [
+            "reims-go.exe",
+            "Reims-Go"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Nwflower/Reims-Go",
+        "re": "^v(\\d+\\.\\d+\\.\\d+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Nwflower/Reims-Go/releases/download/v$version/reims-go-v$version-windows-amd64.exe#/reims-go.exe"
+            }
+        }
+    }
+}
