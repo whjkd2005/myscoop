@@ -10,6 +10,12 @@
     },
     "bin": [["vivapad.exe","vivapad"],["vivapad.exe","vp"]],
     "shortcuts": [["vivapad.exe","VivaPad"]],
+    "post_install": [
+        "Write-Host \"Tip: Run 'vivapad --register-shell' to enable the Windows Explorer 'Edit with VivaPad' context menu.\" -ForegroundColor Cyan"
+],
+    "pre_uninstall": [
+        "if ($cmd -ne 'update' -and (Test-Path \"$dir\\vivapad.exe\")) { & \"$dir\\vivapad.exe\" --unregister-shell }"
+]
     "checkver": {
         "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/latest/download/latest.json",
         "jsonpath": "$.latest.version"
