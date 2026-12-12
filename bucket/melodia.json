@@ -1,0 +1,36 @@
+{
+    "version": "2.5.4",
+    "description": "Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop）",
+    "homepage": "https://rinchao0721.github.io/Melodia/",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "便携解包：官方 windows-x64.zip 是 jpackage 应用镜像（自带 JRE），解压即用，不写注册表、不装服务；目录内附带的 uninstall.exe 可忽略。",
+        "数据目录：设置 / 曲库 / 日志在 %APPDATA%\\Melodia，缓存在 %LOCALAPPDATA%\\Melodia\\cache，下载默认到「音乐\\Melodia」，均不在安装目录，故无需 persist。",
+        "运行要求：64 位 Windows 10 及以上；桌面端使用 libmpv 播放，支持 SMTC 媒体控制、全局快捷键与桌面歌词。",
+        "应用内置更新检查（UpdateDialog）发现新版本时只会用浏览器打开该版本的 GitHub 发布页（不自动安装）；用 Scoop 管版本时建议改用 `scoop update melodia`。",
+        "按本桶策略省略 hash；可用上游 Release 资产核对（GitHub API 提供 sha256 digest）。"
+    ],
+    "extract_dir": "Melodia",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ShuiGongYU/Melodia/releases/download/v2.5.4/Melodia-v2.5.4-windows-x64.zip"
+        }
+    },
+    "bin": "Melodia.exe",
+    "shortcuts": [
+        [
+            "Melodia.exe",
+            "Melodia"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/ShuiGongYU/Melodia"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ShuiGongYU/Melodia/releases/download/v$version/Melodia-v$version-windows-x64.zip"
+            }
+        }
+    }
+}
