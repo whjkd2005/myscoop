@@ -15,7 +15,7 @@
 ],
     "pre_uninstall": [
         "if ($cmd -ne 'update' -and (Test-Path \"$dir\\vivapad.exe\")) { & \"$dir\\vivapad.exe\" --unregister-shell }"
-]
+],
     "checkver": {
         "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/latest/download/latest.json",
         "jsonpath": "$.latest.version"
