@@ -1,20 +1,23 @@
 {
     "version": "1.1.7",
     "description": "轻量、快速的跨平台原生文本与日志编辑器",
-    "homepage": "https://github.com/caichangqing1120/vivapad",
+    "homepage": "https://cnb.cool/caichangqing1120/vivapad",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/caichangqing1120/vivapad/releases/download/v1.1.7/vivapad-1.1.7-windows-amd64.zip"
+            "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/download/v1.1.7/vivapad-1.1.7-windows-amd64.zip"
         }
     },
     "bin": [["vivapad.exe","vivapad"],["vivapad.exe","vp"]],
     "shortcuts": [["vivapad.exe","VivaPad"]],
-    "checkver": "github",
+    "checkver": {
+        "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/latest/download/latest.json",
+        "jsonpath": "$.latest.version"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/caichangqing1120/vivapad/releases/download/v$version/vivapad-$version-windows-amd64.zip"
+                "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/download/v$version/vivapad-$version-windows-amd64.zip"
             }
         }
     }
