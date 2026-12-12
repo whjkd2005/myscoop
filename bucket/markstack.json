@@ -1,0 +1,37 @@
+{
+    "version": "1.2.12",
+    "description": "墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先）",
+    "homepage": "https://cnb.cool/caichangqing1120/markstack",
+    "license": "Apache-2.0",
+    "notes": [
+        "便携解包：官方 windows-amd64.zip 为单文件 markstack.exe（附带若干第三方许可证文本），解压即用，无需 WebView 或额外运行库。",
+        "未签名：SmartScreen 可能提示，点「更多信息 → 仍要运行」；可用同版本的 SHA256SUMS 资产核对。",
+        "数据目录：设置 / 会话 / 快照 / AI / MCP 在 %APPDATA%\\MarkStack，同步与备份快照在 %APPDATA%\\markstack，均不在安装目录，故无需 persist。",
+        "单文件夹便携：在安装目录（与 markstack.exe 同级）新建 portable-data 目录，应用会把上述数据重定向到其中；如启用请为它加 persist。",
+        "应用内置自动更新（AutoUpdate 后台静默下载、就绪后提示安装）会就地替换 exe；用 Scoop 管版本时建议在设置里关闭，改用 scoop update markstack。",
+        "按本桶策略省略 hash；可对照上游 SHA256SUMS 中的 markstack-<version>-windows-amd64.zip 行校验。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://cnb.cool/caichangqing1120/markstack/-/releases/download/v1.2.12/markstack-1.2.12-windows-amd64.zip"
+        }
+    },
+    "bin": "markstack.exe",
+    "shortcuts": [
+        [
+            "markstack.exe",
+            "MarkStack"
+        ]
+    ],
+    "checkver": {
+        "url": "https://cnb.cool/caichangqing1120/markstack/-/releases/latest/download/latest.json",
+        "jsonpath": "$.latest.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://cnb.cool/caichangqing1120/markstack/-/releases/download/v$version/markstack-$version-windows-amd64.zip"
+            }
+        }
+    }
+}
