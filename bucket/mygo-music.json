@@ -1,11 +1,11 @@
 {
-  "version": "0.1.26",
+  "version": "0.1.27",
   "description": "原生桌面音乐播放器，支持通过插件扩展音乐服务",
   "homepage": "https://music.egoist.dev/",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/egoist/mygo-music/releases/download/v0.1.26/mygo-music-0.1.26-windows-amd64.tar.gz"
+      "url": "https://github.com/egoist/mygo-music/releases/download/v0.1.27/mygo-music-0.1.27-windows-amd64.tar.gz"
     }
   },
   "persist": "AppData/Roaming/MyGo Music",
