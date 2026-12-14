@@ -1,33 +1,33 @@
 {
-    "version": "0.4.0",
-    "description": "A Markdown reader and editor for Windows and Linux",
-    "homepage": "https://github.com/mirad-tech/vellora",
-    "license": "MIT",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/mirad-tech/vellora/releases/download/v0.4.0/Vellora-0.4.0-portable-x64.zip",
-            "extract_dir": "Vellora-0.4.0-portable"
-        }
-    },
-    "bin": "vellora.exe",
-    "shortcuts": [
-        [
-            "vellora.exe",
-            "Vellora"
-        ]
-    ],
-    "pre_install": "if (!(Test-Path \"$dir\\Vellora.ini\")) { New-Item -ItemType File -Path \"$dir\\Vellora.ini\" | Out-Null }",
-    "persist": "Vellora.ini",
-    "notes": "便携模式下设置（窗口大小、侧边栏打开的文件夹等）保存在程序目录的 Vellora.ini 中，已通过 persist 跨版本保留；安装目录不可写时改存注册表 HKCU\\Software\\Vellora Contributors\\Vellora。便携版自身不注册文件关联或快捷方式，开始菜单快捷方式由 Scoop 创建。",
-    "checkver": {
-        "github": "https://github.com/mirad-tech/vellora"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/mirad-tech/vellora/releases/download/v$version/Vellora-$version-portable-x64.zip",
-                "extract_dir": "Vellora-$version-portable"
-            }
-        }
+  "version": "0.4.1",
+  "description": "A Markdown reader and editor for Windows and Linux",
+  "homepage": "https://github.com/mirad-tech/vellora",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mirad-tech/vellora/releases/download/v0.4.1/Vellora-0.4.1-portable-x64.zip",
+      "extract_dir": "Vellora-0.4.1-portable"
     }
+  },
+  "bin": "vellora.exe",
+  "shortcuts": [
+    [
+      "vellora.exe",
+      "Vellora"
+    ]
+  ],
+  "pre_install": "if (!(Test-Path \"$dir\\Vellora.ini\")) { New-Item -ItemType File -Path \"$dir\\Vellora.ini\" | Out-Null }",
+  "persist": "Vellora.ini",
+  "notes": "便携模式下设置（窗口大小、侧边栏打开的文件夹等）保存在程序目录的 Vellora.ini 中，已通过 persist 跨版本保留；安装目录不可写时改存注册表 HKCU\\Software\\Vellora Contributors\\Vellora。便携版自身不注册文件关联或快捷方式，开始菜单快捷方式由 Scoop 创建。",
+  "checkver": {
+    "github": "https://github.com/mirad-tech/vellora"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/mirad-tech/vellora/releases/download/v$version/Vellora-$version-portable-x64.zip",
+        "extract_dir": "Vellora-$version-portable"
+      }
+    }
+  }
 }
