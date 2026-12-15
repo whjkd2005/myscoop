@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.2",
+  "version": "2026.12.15.4",
   "description": "DeepSeek Harness Uncensored（DSHU）：基于 DeepSeek Harness 的桌面智能体工作台（内置破甲提示词，含软件开发 / 网络安全 / 逆向 / 写作模式）",
   "homepage": "https://github.com/Water-Run/deepseek-harness-uncensored",
   "license": "GPL-3.0-or-later",
@@ -11,7 +11,7 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/download/v2026.12.12.2/DSHU-2026.12.12.2-win-x64.exe#/dl.7z",
+      "url": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/download/v2026.12.15.4/DSHU-2026.12.15.4-win-x64.exe#/dl.7z",
       "hash": "384953d8eabc162e48c72e44367141d92ad91060a5d856f003d92c11f92c8a08",
       "bin": "DeepSeek Harness Uncensored.exe",
       "shortcuts": [
