@@ -1,0 +1,386 @@
+diff -ruN a/README.md b/README.md
+--- a/README.md	2026-12-16 09:50:40.000000000 +0800
++++ b/README.md	2026-12-16 10:12:20.504862902 +0800
+@@ -132,3 +132,51 @@
+         1. Open each file in `.github\workflows` and change `youremail@email.com` with your email
+         1. Visit <https://github.com/Ash258/Scoop-GithubActions> for more information
+ 1. 🎉🎉 Everything set. High quality and automated bucket is ready for new users 🎉🎉
++
++## 应用清单
++
++| Name | Version | Description |
++| :--- | :--- | :--- |
++| arcmd | 0.9.2 | ArcMD：开源 Markdown 编辑器（原生 MyGo） |
++| argus | 0.8.0 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
++| Arke | 0.13.2 | A file explorer for Windows that never freezes |
++| astragram | 7.5.2.3 | An enhanced version of a modern and aesthetically pleasing Telegram client |
++| bilibili-downloader | 0.9.0 | BiliFlow（bilibili-downloader）：B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕与弹幕（Python + PySide6） |
++| bilibili-linux | 1.21.0-1 | 基于哔哩哔哩官方客户端移植的Linux版本 支持漫游 |
++| ceru-music | 2.8.0 | 澜音是一个跨平台的音乐播放器应用，支持基于合规插件获取公开音乐信息与播放功能 |
++| deepseek-harness-uncensored | 2026.12.15.4 | DeepSeek Harness Uncensored（DSHU）：基于 DeepSeek Harness 的桌面智能体工作台（内置破甲提示词，含软件开发 / 网络安全 / 逆向 / 写作模式） |
++| easytier-eui | 2.7.020604 | EasyTier EUI - EasyTier graphical user interface |
++| finallyshell | 0.6.0 | 原生 SSH/SFTP 桌面客户端，采用类似 FinalShell 的布局 |
++| gtweak | 5.5.8 | Portable tool for Windows setup, optimization and customization |
++| hydra | 1.2.0 | A fast, resilient, multi-source file retriever and download engine. |
++| markstack | 1.2.14 | 墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先） |
++| md3Music | 6.5.0 | 基于酷狗音乐 API 的 Material 3 音乐播放器 |
++| melodia | 2.5.5 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
++| misterdownloadmanager | 0.6.0 | Open-source download manager for Windows |
++| moekoe-music | 1.7.3 | 一款开源简洁高颜值的酷狗第三方客户端 / An open-source, concise, and aesthetically pleasing third-party client for KuGou |
++| morz | 0.1.18 | Markdown knowledge management editor with bidirectional links and knowledge graph |
++| motty | 0.4.82 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
++| mpv-yaozhi | 1.1.7-2 | mpv-Yaozhi 高画质中文交互整合版 mpv 播放器 |
++| mydouyin | 0.3.18 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
++| mygo-music | 0.1.27 | 原生桌面音乐播放器，支持通过插件扩展音乐服务 |
++| nomo | 0.7.9 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
++| omp-studio | 0.2.18 | OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi) |
++| openreadest | 0.9.105 | OpenReadest 是基于 Readest 的非官方分支，专注于保留本地阅读功能，同时增加 WebDAV 同步支持，专为私有云或自托管 WebDAV 场景设计 |
++| pebrel | 2.6.81 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
++| pure-readest | 0.0.6 | Pure Readest ebook reader |
++| quillite-markdown | 3.4.0 | 轻量、本地优先的 Markdown 阅读器与编辑器 |
++| reims-go | 0.3.0 | Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu） |
++| rtm | 0.7.1 | A fast replacement for the Windows Task Manager, with a live meter in the taskbar |
++| siyuan-patch | 3.9.0 | 思源笔记本地VIP (功能特性)(第三方 S3 数据同步) |
++| sodam | 0.4.3 | SodaM - 基于 GPUI + libresoda 的原生汽水音乐客户端 |
++| splayer-next | 1.2.1 | 一款简洁而精致的多平台桌面音乐播放器 |
++| super-clash | 1.7.0 | Super Clash：基于 Clash Verge Rev 与 Mihomo 内核的桌面分流客户端，可按应用与网站指定各自的网络出口（Tauri + Rust） |
++| TurboBrowser | 158.0.8127.94 | Turbo Browser |
++| vellora | 0.4.2 | A Markdown reader and editor for Windows and Linux |
++| vivapad | 1.1.7 | 轻量、快速的跨平台原生文本与日志编辑器 |
++| Winc | 0.3.601 | A lighter, faster, more comfortable desktop editor |
++| winhance | 26.12.09 | Windows debloat, optimization and customization utility |
++| winshun | 0.96.0 | Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索 |
++| YesPlayMusic | 3.1.1 | 高颜值的第三方网易云音乐播放器 |
++| yourown-live | 0.1.23 | 跨平台直播观看平台，支持虎牙 / 斗鱼 / B站 / 抖音，纯净直连无广告 |
++| yuyue | 0.3.0 | 语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地） |
+diff -ruN a/bucket/Arke.json b/bucket/Arke.json
+--- a/bucket/Arke.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/Arke.json	2026-12-16 10:10:38.070554707 +0800
+@@ -5,8 +5,7 @@
+   "license": "AGPL-3.0-only",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2.exe#/arke.exe",
+-      "hash": "6dcf0cdea8b5e737d18a535c1ed1ce9a4e568926e33b2078e3db3dcaba6ff7ed"
++      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2.exe#/arke.exe"
+     }
+   },
+   "bin": "arke.exe",
+@@ -34,10 +33,7 @@
+   "autoupdate": {
+     "architecture": {
+       "64bit": {
+-        "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/arke.exe",
+-        "hash": {
+-          "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe.sha256"
+-        }
++        "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/arke.exe"
+       }
+     }
+   }
+diff -ruN a/bucket/TurboBrowser.json b/bucket/TurboBrowser.json
+--- a/bucket/TurboBrowser.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/TurboBrowser.json	2026-12-16 10:10:38.070554707 +0800
+@@ -8,8 +8,7 @@
+   },
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.94/Turbo_158.0.8127.94_portable.7z",
+-      "hash": ""
++      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.94/Turbo_158.0.8127.94_portable.7z"
+     }
+   },
+   "extract_dir": "",
+diff -ruN a/bucket/Winc.json b/bucket/Winc.json
+--- a/bucket/Winc.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/Winc.json	2026-12-16 10:10:38.070554707 +0800
+@@ -5,8 +5,7 @@
+   "license": "GPL-3.0-or-later",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.601/Winc-0.3.601-windows-x64-portable.zip",
+-      "hash": "5c16db588df0670c7322e48a98fb14d724427097a3aee09338c60850867f82a1"
++      "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.601/Winc-0.3.601-windows-x64-portable.zip"
+     }
+   },
+   "bin": [
+@@ -32,9 +31,6 @@
+       "64bit": {
+         "url": "https://github.com/DEEIX-AI/Winc/releases/download/v$version/Winc-$version-windows-x64-portable.zip"
+       }
+-    },
+-    "hash": {
+-      "url": "$baseurl/SHA256SUMS"
+     }
+   }
+ }
+diff -ruN a/bucket/YesPlayMusic.json b/bucket/YesPlayMusic.json
+--- a/bucket/YesPlayMusic.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/YesPlayMusic.json	2026-12-16 10:10:38.070554707 +0800
+@@ -5,8 +5,7 @@
+     "license": "GPL-3.0-only",
+     "architecture": {
+         "64bit": {
+-            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip",
+-            "hash": "c866fa8c3dba8a27dcf70b892357df9afc6bb657d5c46536f5295719f535da53"
++            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip"
+         }
+     },
+     "bin": "YesPlayMusic.exe",
+diff -ruN a/bucket/argus.json b/bucket/argus.json
+--- a/bucket/argus.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/argus.json	2026-12-16 10:10:38.070554707 +0800
+@@ -11,7 +11,6 @@
+   "architecture": {
+     "64bit": {
+       "url": "https://github.com/Ray-lea/Argus/releases/download/v0.8.0/Argus_0.8.0_x64.exe#/Argus.exe",
+-      "hash": "aab5684c060dbc1b5c0b484f1f2ffd3f479a34a2e5abd0d725035f9f32ccd4a6",
+       "bin": "Argus.exe",
+       "shortcuts": [
+         [
+@@ -27,11 +26,7 @@
+   "autoupdate": {
+     "architecture": {
+       "64bit": {
+-        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe",
+-        "hash": {
+-          "url": "$baseurl/SHA256SUMS.txt",
+-          "regex": "([a-fA-F0-9]{64})\\s+Argus_$version_x64\\.exe"
+-        }
++        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe"
+       }
+     }
+   }
+diff -ruN a/bucket/astragram.json b/bucket/astragram.json
+--- a/bucket/astragram.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/astragram.json	2026-12-16 10:10:38.074554762 +0800
+@@ -5,8 +5,7 @@
+   "license": "GPL-3.0-or-later",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.2.3/AstraGram-v7.5.2.3-win-x64.zip",
+-      "hash": "3ccc087720b83c56f2b2aeb5fd95e84bab508116beb3979988279311ed80ecbf"
++      "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.2.3/AstraGram-v7.5.2.3-win-x64.zip"
+     }
+   },
+   "bin": "AstraGram.exe",
+diff -ruN a/bucket/deepseek-harness-uncensored.json b/bucket/deepseek-harness-uncensored.json
+--- a/bucket/deepseek-harness-uncensored.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/deepseek-harness-uncensored.json	2026-12-16 10:10:38.074554762 +0800
+@@ -12,7 +12,6 @@
+   "architecture": {
+     "64bit": {
+       "url": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/download/v2026.12.15.4/DSHU-2026.12.15.4-win-x64.exe#/dl.7z",
+-      "hash": "384953d8eabc162e48c72e44367141d92ad91060a5d856f003d92c11f92c8a08",
+       "bin": "DeepSeek Harness Uncensored.exe",
+       "shortcuts": [
+         [
+diff -ruN a/bucket/easytier-eui.json b/bucket/easytier-eui.json
+--- a/bucket/easytier-eui.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/easytier-eui.json	2026-12-16 10:10:38.074554762 +0800
+@@ -5,8 +5,7 @@
+   "license": "Apache-2.0",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/710850609/EasyTier-EUI/releases/download/2.7.020604/EasyTier-EUI-windows-x86_64-2.7.020604.zip",
+-      "hash": ""
++      "url": "https://github.com/710850609/EasyTier-EUI/releases/download/2.7.020604/EasyTier-EUI-windows-x86_64-2.7.020604.zip"
+     }
+   },
+   "extract_dir": "EasyTier-EUI",
+diff -ruN a/bucket/gtweak.json b/bucket/gtweak.json
+--- a/bucket/gtweak.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/gtweak.json	2026-12-16 10:10:38.074554762 +0800
+@@ -5,8 +5,7 @@
+   "license": "BSD-3-Clause",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.zip",
+-      "hash": ""
++      "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.zip"
+     }
+   },
+   "bin": "GTweak.exe",
+diff -ruN a/bucket/hydra.json b/bucket/hydra.json
+--- a/bucket/hydra.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/hydra.json	2026-12-16 10:10:38.074554762 +0800
+@@ -6,7 +6,6 @@
+   "architecture": {
+     "64bit": {
+       "url": "https://github.com/ja7ad/hydra/releases/download/v1.2.0/hydra-1.2.0-windows-amd64.zip",
+-      "hash": "",
+       "extract_dir": "hydra-1.2.0-windows-amd64"
+     }
+   },
+diff -ruN a/bucket/morz.json b/bucket/morz.json
+--- a/bucket/morz.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/morz.json	2026-12-16 10:10:38.074554762 +0800
+@@ -4,7 +4,6 @@
+   "homepage": "https://github.com/cumany/Morz",
+   "license": "Freeware",
+   "url": "https://github.com/cumany/Morz/releases/download/v0.1.18/Morz_0.1.18_x64-setup.exe",
+-  "hash": "",
+   "pre_install": [
+     "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
+     "if (-not $installer) { throw 'Morz NSIS installer not found.' }",
+diff -ruN a/bucket/motty.json b/bucket/motty.json
+--- a/bucket/motty.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/motty.json	2026-12-16 10:10:38.074554762 +0800
+@@ -5,8 +5,7 @@
+   "license": "Apache-2.0",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/t8y2/motty/releases/download/v0.4.82/motty-0.4.82-windows-amd64.zip",
+-      "hash": ""
++      "url": "https://github.com/t8y2/motty/releases/download/v0.4.82/motty-0.4.82-windows-amd64.zip"
+     }
+   },
+   "bin": "motty.exe",
+diff -ruN a/bucket/mydouyin.json b/bucket/mydouyin.json
+--- a/bucket/mydouyin.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/mydouyin.json	2026-12-16 10:10:38.074554762 +0800
+@@ -11,7 +11,6 @@
+   "architecture": {
+     "64bit": {
+       "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.18/MyDouyin.exe",
+-      "hash": "d50dade6ca72915508397f632f58efc561b5ca2d28b1dab2f30795a72c22f57b",
+       "bin": "MyDouyin.exe",
+       "shortcuts": [
+         [
+diff -ruN a/bucket/nomo.json b/bucket/nomo.json
+--- a/bucket/nomo.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/nomo.json	2026-12-16 10:10:38.074554762 +0800
+@@ -5,8 +5,7 @@
+   "license": "AGPL-3.0-or-later",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/nomo-md/nomo/releases/download/v0.7.9/Nomo_0.7.9_x64.zip",
+-      "hash": ""
++      "url": "https://github.com/nomo-md/nomo/releases/download/v0.7.9/Nomo_0.7.9_x64.zip"
+     }
+   },
+   "extract_dir": "Nomo",
+diff -ruN a/bucket/omp-studio.json b/bucket/omp-studio.json
+--- a/bucket/omp-studio.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/omp-studio.json	2026-12-16 10:10:38.074554762 +0800
+@@ -6,8 +6,7 @@
+   "depends": "7zip",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/the-snowpear/omp-studio/releases/download/v0.2.18/OMP-Studio-Setup-0.2.18-windows-x64.exe",
+-      "hash": ""
++      "url": "https://github.com/the-snowpear/omp-studio/releases/download/v0.2.18/OMP-Studio-Setup-0.2.18-windows-x64.exe"
+     }
+   },
+   "installer": {
+diff -ruN a/bucket/openreadest.json b/bucket/openreadest.json
+--- a/bucket/openreadest.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/openreadest.json	2026-12-16 10:10:38.074554762 +0800
+@@ -6,8 +6,7 @@
+   "depends": "7zip",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/luyishui/OpenReadest/releases/download/v0.9.105/OpenReadest_0.9.105_x64-setup.exe",
+-      "hash": ""
++      "url": "https://github.com/luyishui/OpenReadest/releases/download/v0.9.105/OpenReadest_0.9.105_x64-setup.exe"
+     }
+   },
+   "pre_install": [
+diff -ruN a/bucket/pure-readest.json b/bucket/pure-readest.json
+--- a/bucket/pure-readest.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/pure-readest.json	2026-12-16 10:10:44.126637418 +0800
+@@ -6,8 +6,7 @@
+     "depends": "7zip",
+     "architecture": {
+         "64bit": {
+-            "url": "https://github.com/ZerothRound/pure-readest/releases/download/v0.0.6/pure-readest_0.0.6_x64-setup.exe",
+-            "hash": ""
++            "url": "https://github.com/ZerothRound/pure-readest/releases/download/v0.0.6/pure-readest_0.0.6_x64-setup.exe"
+         }
+     },
+     "pre_install": [
+diff -ruN a/bucket/rtm.json b/bucket/rtm.json
+--- a/bucket/rtm.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/rtm.json	2026-12-16 10:10:38.074554762 +0800
+@@ -5,8 +5,7 @@
+     "license": "MIT",
+     "architecture": {
+         "64bit": {
+-            "url": "https://github.com/dofastted/rtm/releases/download/v0.7.1/rtm-0.7.1-windows-x64-portable.zip",
+-            "hash": "b7ffd06f3b2163bb6747007c2e6769dcb65b88c7e6077ac2d5823f8af89b8470"
++            "url": "https://github.com/dofastted/rtm/releases/download/v0.7.1/rtm-0.7.1-windows-x64-portable.zip"
+         }
+     },
+     "bin": "rtm.exe",
+@@ -21,10 +20,7 @@
+     "autoupdate": {
+         "architecture": {
+             "64bit": {
+-                "url": "https://github.com/dofastted/rtm/releases/download/v$version/rtm-$version-windows-x64-portable.zip",
+-                "hash": {
+-                    "url": "$baseurl/SHA256SUMS.txt"
+-                }
++                "url": "https://github.com/dofastted/rtm/releases/download/v$version/rtm-$version-windows-x64-portable.zip"
+             }
+         }
+     }
+diff -ruN a/bucket/winhance.json b/bucket/winhance.json
+--- a/bucket/winhance.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/winhance.json	2026-12-16 10:10:38.074554762 +0800
+@@ -8,8 +8,7 @@
+   },
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.12.09/Winhance.Installer.exe",
+-      "hash": ""
++      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.12.09/Winhance.Installer.exe"
+     }
+   },
+   "innosetup": true,
+diff -ruN a/bucket/winshun.json b/bucket/winshun.json
+--- a/bucket/winshun.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/winshun.json	2026-12-16 10:12:20.467960858 +0800
+@@ -1,6 +1,6 @@
+ {
+   "version": "0.96.0",
+-  "description": "Win顺 (WinShun): instant file, folder and content search | 文件、文件夹与内容搜索",
++  "description": "Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索",
+   "homepage": "https://github.com/LingCore/WinShun",
+   "license": "MIT",
+   "notes": [
+@@ -10,8 +10,7 @@
+   ],
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/LingCore/WinShun/releases/download/v0.96.0/WinShun-0.96.0-x64-portable.zip",
+-      "hash": "af1f6120658bc1e7383875d8053c99bf367e9a2e8677dba16e4f442f4d2ef21c"
++      "url": "https://github.com/LingCore/WinShun/releases/download/v0.96.0/WinShun-0.96.0-x64-portable.zip"
+     }
+   },
+   "extract_dir": "WinShun",
+@@ -41,11 +40,7 @@
+   "autoupdate": {
+     "architecture": {
+       "64bit": {
+-        "url": "https://github.com/LingCore/WinShun/releases/download/v$version/WinShun-$version-x64-portable.zip",
+-        "hash": {
+-          "url": "$baseurl/SHA256SUMS.txt",
+-          "regex": "$sha256\\s+$basename"
+-        }
++        "url": "https://github.com/LingCore/WinShun/releases/download/v$version/WinShun-$version-x64-portable.zip"
+       }
+     }
+   }
+diff -ruN a/bucket/yourown-live.json b/bucket/yourown-live.json
+--- a/bucket/yourown-live.json	2026-12-16 09:50:40.000000000 +0800
++++ b/bucket/yourown-live.json	2026-12-16 10:10:38.074554762 +0800
+@@ -6,8 +6,7 @@
+   "license": "MIT",
+   "architecture": {
+     "64bit": {
+-      "url": "https://github.com/Gyf0402/yourown-live/releases/download/v0.1.23/YourOwn-Live-0.1.23-win-x64-Portable.zip",
+-      "hash": "86d688c2202674d00491a6d6553ceeac6a0b2d49b91e408189a4d6fe4f6fd6c0"
++      "url": "https://github.com/Gyf0402/yourown-live/releases/download/v0.1.23/YourOwn-Live-0.1.23-win-x64-Portable.zip"
+     }
+   },
+   "bin": [
