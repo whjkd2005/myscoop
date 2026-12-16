@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: update-manifests
@@ -759,6 +758,25 @@ jobs:
                   -Encoding utf8 `
                   -Append
 
+          if ($env:GITHUB_STEP_SUMMARY) {
+              $summary = @(
+                  "## Scoop manifest update"
+                  ""
+                  "- Updated: $($updated.Count)"
+                  "- Unchanged: $($unchanged.Count)"
+                  "- Skipped: $($skipped.Count)"
+                  "- Failed: $($failed.Count)"
+                  "- JSON fail: $($jsonFailed.Count)"
+              )
+
+              if ($failed.Count -gt 0 -or $jsonFailed.Count -gt 0) {
+                  $summary += ""
+                  $summary += "**Failed manifests**: " + (($failed + $jsonFailed | Sort-Object -Unique) -join ", ")
+              }
+
+              $summary | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          }
+
       # ========================================
       # Show git changes
       # ========================================
@@ -776,26 +794,30 @@ jobs:
           git diff -- bucket
 
       # ========================================
-      # Create pull request (do not push main)
+      # Commit and push directly to master (auto-merge)
       # ========================================
 
-      - name: Create or update pull request
-        uses: peter-evans/create-pull-request@v6
-        with:
-          commit-message: "chore: update Scoop manifests"
-          branch: checkver/update
-          delete-branch: true
-          title: "chore: update Scoop manifests"
-          labels: automated, checkver
-          add-paths: |
-            bucket/**
-          body: |
-            自动更新 Scoop 清单，合并前请人工核对：
+      - name: Commit and push manifests
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
 
-            - [ ] autoupdate 生成的 URL 与真实 Release 资产名逐字一致
-            - [ ] 清单仍然不写 hash（本技能策略）
-            - [ ] 位数/架构未被错误改动（NSIS 32 位外壳 ≠ 载荷位数）
-            - [ ] disabled / deprecated 的包没有被悄悄重新启用
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- bucket
+
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+              Write-Host "No manifest changes to commit."
+              exit 0
+          }
+
+          git commit -m "chore: update Scoop manifests"
+          if ($LASTEXITCODE -ne 0) { throw "git commit failed" }
+
+          git push origin HEAD:master
+          if ($LASTEXITCODE -ne 0) { throw "git push failed" }
 
       # ========================================
       # Fail workflow if any manifest failed
