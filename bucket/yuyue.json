@@ -1,5 +1,5 @@
 {
-    "version": "0.2.4",
+    "version": "0.3.0",
     "description": "语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地）",
     "homepage": "https://yuyue-read.airhost.site/",
     "license": "GPL-3.0-only",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/inokoru/yuyue/releases/download/v0.2.4/Yuyue-0.2.4-windows-x64.zip",
-            "extract_dir": "Yuyue-0.2.4-windows-x64",
+            "url": "https://github.com/inokoru/yuyue/releases/download/v0.3.0/Yuyue-0.3.0-windows-x64.zip",
+            "extract_dir": "Yuyue-0.3.0-windows-x64",
             "bin": "Yuyue.exe",
             "shortcuts": [
                 [
