@@ -183,7 +183,7 @@ jobs:
                   [string]$Version
               )
 
-              if ([regex]::IsMatch($Template, '\$(?!version\b)[A-Za-z_]|\$\{')) {
+              if ([regex]::IsMatch($Template, '\$(?!version)[A-Za-z_]|\$\{')) {
                   throw "Unsupported autoupdate placeholder (only $version is supported): $Template"
               }
 
