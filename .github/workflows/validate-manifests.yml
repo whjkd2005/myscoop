@@ -1,0 +1,61 @@
+name: Validate and Sync Manifest Table
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'bucket/**.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-manifests
+  cancel-in-progress: false
+
+jobs:
+  validate-manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout bucket
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate manifests
+        shell: pwsh
+        run: |
+          $bad = @()
+          foreach ($file in Get-ChildItem bucket -Filter *.json) {
+              try {
+                  $null = Get-Content $file.FullName -Raw | ConvertFrom-Json
+              } catch {
+                  $bad += "$($file.Name): $($_.Exception.Message)"
+              }
+          }
+          if ($bad.Count -gt 0) {
+              $bad | ForEach-Object { Write-Host "::error::$_" }
+              exit 1
+          }
+          Write-Host "All $((Get-ChildItem bucket -Filter *.json).Count) manifests are valid JSON."
+
+      - name: Sync README manifest table
+        run: python3 .github/scripts/update_readme_table.py
+
+      - name: Commit README if changed
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+              Write-Host "README unchanged."
+              exit 0
+          }
+
+          git commit -m "docs: sync README manifest table [skip ci]"
+          git pull --rebase origin master
+          git push origin HEAD:master
