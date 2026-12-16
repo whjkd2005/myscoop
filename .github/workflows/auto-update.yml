@@ -3,11 +3,18 @@ name: Update Scoop Manifests
 on:
   workflow_dispatch:
   schedule:
-    # 每天北京时间 03:00（UTC 19:00）
-    - cron: "0 4,16 * * *"
+    # 北京时间 00:00（UTC 16:00 前一天）
+    - cron: "0 16 * * *"
+    # 北京时间 12:00（UTC 04:00）
+    - cron: "0 4 * * *"
 
 permissions:
   contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-manifests
+  cancel-in-progress: false
 
 jobs:
   update-manifests:
@@ -102,9 +109,7 @@ jobs:
           # Manifests that must NOT be auto-updated.
           #
           # Reasons for skipping:
-          #   - tag and file name use different version
-          #     strings (e.g. bilibili-linux: tag v1.19.0-1
-          #     but file bilibili-1.19.0-x64.exe)
+          #   - tag and file name use different version strings
           #   - pre-release / suffixed versions
           #   - manual edits required
           #
@@ -112,9 +117,9 @@ jobs:
           # manifest base name (file name without .json).
           # ========================================
 
-          $skipList = @(
-              "bilibili-linux"
-          )
+          # 当前为空：bucket/ 下没有需要跳过的清单。
+          # （原先的 bilibili-linux 在 bucket/ 下并不存在，已移除。）
+          $skipList = @()
 
           Write-Host "========================================"
           Write-Host "Scoop bucket: $bucketDir"
@@ -177,6 +182,10 @@ jobs:
                   [Parameter(Mandatory = $true)]
                   [string]$Version
               )
+
+              if ([regex]::IsMatch($Template, '\$(?!version\b)[A-Za-z_]|\$\{')) {
+                  throw "Unsupported autoupdate placeholder (only $version is supported): $Template"
+              }
 
               return $Template.Replace('$version', $Version)
           }
@@ -250,7 +259,7 @@ jobs:
           # Update URL and extract_dir only
           #
           # IMPORTANT:
-          # hash is NEVER touched.
+          # hash 一律不写：旧清单里残留的 hash 会整条删掉（见 6b）。
           #
           # extract_dir must be kept in sync with
           # $version whenever the autoupdate template
@@ -497,7 +506,8 @@ jobs:
                   $output =
                       & $checkver `
                           -App $name `
-                          -Dir $bucketDir 6>&1 2>&1 |
+                          -Dir $bucketDir `
+                          -ThrowError 6>&1 2>&1 |
                           Out-String
 
                   Write-Host "  [debug] checkver output length = $($output.Length)"
@@ -565,10 +575,31 @@ jobs:
                   $manifest.version = $latestVersion
 
                   # ----------------------------------------
+                  # 6b. hash 一律不写：旧清单里若残留 hash 就整条删掉
+                  # ----------------------------------------
+
+                  if ($null -ne (Get-PropertyValue -Object $manifest -Name "hash")) {
+                      $manifest.PSObject.Properties.Remove("hash")
+                  }
+
+                  $manifestArchitectureForHash =
+                      Get-PropertyValue `
+                          -Object $manifest `
+                          -Name "architecture"
+
+                  if ($null -ne $manifestArchitectureForHash) {
+                      foreach ($archHashProperty in $manifestArchitectureForHash.PSObject.Properties) {
+                          if ($null -ne (Get-PropertyValue -Object $archHashProperty.Value -Name "hash")) {
+                              $archHashProperty.Value.PSObject.Properties.Remove("hash")
+                          }
+                      }
+                  }
+
+                  # ----------------------------------------
                   # 7. Update URL / extract_dir
                   #
-                  # ONLY version + URL + extract_dir are changed.
-                  # hash is NOT read, NOT calculated, NOT modified.
+                  # ONLY version + URL + extract_dir (+ removal of any stale hash) are changed.
+                  # hash 一律不写：旧清单里残留的 hash 在 6b 已整条删掉。
                   # ----------------------------------------
 
                   $urlChanged =
@@ -600,7 +631,7 @@ jobs:
                   Write-Host "  Version     : $currentVersion -> $latestVersion"
                   Write-Host "  URL         : updated"
                   Write-Host "  extract_dir : updated (if present)"
-                  Write-Host "  Hash        : untouched"
+                  Write-Host "  Hash        : not written (removed if present)"
 
                   $updated += $name
               }
@@ -739,34 +770,27 @@ jobs:
           git diff -- bucket
 
       # ========================================
-      # Commit and push
+      # Create pull request (do not push main)
       # ========================================
 
-      - name: Commit and push
-        shell: pwsh
-        run: |
-          $ErrorActionPreference = 'Stop'
+      - name: Create or update pull request
+        if: env.HAS_FAILURE != 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore: update Scoop manifests"
+          branch: checkver/update
+          delete-branch: true
+          title: "chore: update Scoop manifests"
+          labels: automated, checkver
+          add-paths: |
+            bucket/**
+          body: |
+            自动更新 Scoop 清单，合并前请人工核对：
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          $changes =
-              git status --porcelain
-
-          if ([string]::IsNullOrWhiteSpace($changes)) {
-
-              Write-Host "No manifest changes."
-              Write-Host "Nothing to commit."
-
-              exit 0
-          }
-
-          git add bucket
-
-          git commit `
-              -m "chore: update Scoop manifests"
-
-          git push
+            - [ ] autoupdate 生成的 URL 与真实 Release 资产名逐字一致
+            - [ ] 清单仍然不写 hash（本技能策略）
+            - [ ] 位数/架构未被错误改动（NSIS 32 位外壳 ≠ 载荷位数）
+            - [ ] disabled / deprecated 的包没有被悄悄重新启用
 
       # ========================================
       # Fail workflow if any manifest failed
