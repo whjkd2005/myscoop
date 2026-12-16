@@ -1,29 +1,29 @@
 {
-  "version": "0.4.82",
-  "description": "Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP",
-  "homepage": "https://github.com/t8y2/motty",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/t8y2/motty/releases/download/v0.4.82/motty-0.4.82-windows-amd64.zip"
-    }
-  },
-  "bin": "motty.exe",
-  "shortcuts": [
-    [
-      "motty.exe",
-      "Motty"
-    ]
-  ],
-  "persist": "motty-data",
-  "checkver": {
-    "github": "https://github.com/t8y2/motty"
-  },
-  "autoupdate": {
+    "version": "0.4.84",
+    "description": "Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP",
+    "homepage": "https://github.com/t8y2/motty",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/t8y2/motty/releases/download/v$version/motty-$version-windows-amd64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/t8y2/motty/releases/download/v0.4.84/motty-0.4.84-windows-amd64.zip"
+        }
+    },
+    "bin": "motty.exe",
+    "shortcuts": [
+        [
+            "motty.exe",
+            "Motty"
+        ]
+    ],
+    "persist": "motty-data",
+    "checkver": {
+        "github": "https://github.com/t8y2/motty"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/t8y2/motty/releases/download/v$version/motty-$version-windows-amd64.zip"
+            }
+        }
     }
-  }
 }
