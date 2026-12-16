@@ -24,8 +24,7 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/Nwflower/Reims-Go",
-        "re": "^v(\\d+\\.\\d+\\.\\d+)$"
+        "github": "https://github.com/Nwflower/Reims-Go"
     },
     "autoupdate": {
         "architecture": {
