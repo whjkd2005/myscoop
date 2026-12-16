@@ -24,8 +24,7 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/AoharuCat/Closure",
-        "re": "^v(\\d+\\.\\d+\\.\\d+)$"
+        "github": "https://github.com/AoharuCat/Closure"
     },
     "autoupdate": {
         "architecture": {
