@@ -117,9 +117,11 @@ jobs:
           # manifest base name (file name without .json).
           # ========================================
 
-          # 当前为空：bucket/ 下没有需要跳过的清单。
-          # （原先的 bilibili-linux 在 bucket/ 下并不存在，已移除。）
-          $skipList = @()
+          # bilibili-linux：tag 是 v1.21.1-1，资产名却是 bilibili-1.21.1-x64.exe
+          # （文件名里的版本号没有 -1 后缀），$version 替换会生成 404 URL，必须跳过。
+          $skipList = @(
+              "bilibili-linux"
+          )
 
           Write-Host "========================================"
           Write-Host "Scoop bucket: $bucketDir"
@@ -619,6 +621,10 @@ jobs:
                   $newJson =
                       $manifest |
                       ConvertTo-Json -Depth 100
+
+                  # PowerShell 7 的 ConvertTo-Json 缩进是 2 空格；本仓库 .editorconfig
+                  # 规定 JSON 缩进 4 空格：把每行前导空格翻倍，避免整文件无谓 diff。
+                  $newJson = $newJson -replace '(?m)^( +)', '$1$1'
 
                   [System.IO.File]::WriteAllText(
                       $file.FullName,
