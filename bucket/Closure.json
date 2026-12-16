@@ -1,0 +1,37 @@
+{
+    "version": "0.5.1",
+    "description": "Closure（可露希尔）：开源、本地优先的 AI 长篇小说创作 IDE（Electron）",
+    "homepage": "https://github.com/AoharuCat/Closure",
+    "license": "AGPL-3.0-or-later",
+    "notes": [
+        "Portable Lite 便携版（Windows x64）：解压即用，不写系统安装项，不含应用内自动更新；升级时解压新版覆盖程序目录即可。",
+        "数据目录：%USERPROFILE%\\.closure（配置 / 数据 / 状态 / 缓存 / 日志），不在安装目录内，无需 persist。",
+        "Portable Lite 内置 llama-server 与 ONNX 轻量运行时，不含多 GB 离线模型权重（可在设置中按需下载）。",
+        "首次启动若遇 SmartScreen 提示，点「更多信息 → 仍要运行」（官方构建暂未做代码签名）；可用 Release 的 SHA256SUMS.txt 核对。",
+        "按本桶策略省略 hash；需要校验可对照上游 Release 的 SHA256SUMS.txt。",
+        "上游另有 Lite 安装版（Closure-Setup-*.exe）与 Full 全套离线版（Closure-Full-Setup-*.exe）；本清单采用 Portable Lite。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AoharuCat/Closure/releases/download/v0.5.1/Closure-portable-v0.5.1-win-x64.zip"
+        }
+    },
+    "bin": "Closure.exe",
+    "shortcuts": [
+        [
+            "Closure.exe",
+            "Closure"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/AoharuCat/Closure",
+        "re": "^v(\\d+\\.\\d+\\.\\d+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AoharuCat/Closure/releases/download/v$version/Closure-portable-v$version-win-x64.zip"
+            }
+        }
+    }
+}
