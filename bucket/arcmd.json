@@ -1,0 +1,29 @@
+{
+    "version": "0.9.2",
+    "description": "ArcMD：开源 Markdown 编辑器（原生 MyGo）",
+    "homepage": "https://arcmd.wl.do",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.2/arcmd-0.9.2-windows-amd64.zip"
+        }
+    },
+    "bin": "ArcMD.exe",
+    "shortcuts": [
+        [
+            "ArcMD.exe",
+            "ArcMD"
+        ]
+    ],
+    "notes": "设置位于 %APPDATA%\\ArcMD，默认文档目录为 %USERPROFILE%\\.arcmd\\spaces；不在安装目录内，Scoop 升级不会清除。Windows 的 .zip 便携版支持应用内自动更新。",
+    "checkver": {
+        "github": "https://github.com/Ciao1019/ArcMD"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ciao1019/ArcMD/releases/download/v$version/arcmd-$version-windows-amd64.zip"
+            }
+        }
+    }
+}
