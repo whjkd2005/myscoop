@@ -1,11 +1,11 @@
 {
-    "version": "7.5.2.7",
+    "version": "7.5.3",
     "description": "An enhanced version of a modern and aesthetically pleasing Telegram client",
     "homepage": "https://github.com/Kindness-Net/AstraGram-Desktop",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.2.7/AstraGram-v7.5.2.7-win-x64.zip"
+            "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.3/AstraGram-v7.5.3-win-x64.zip"
         }
     },
     "bin": "AstraGram.exe",

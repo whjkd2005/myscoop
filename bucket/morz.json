@@ -1,38 +1,38 @@
 {
-  "version": "0.1.18",
-  "description": "Markdown knowledge management editor with bidirectional links and knowledge graph",
-  "homepage": "https://github.com/cumany/Morz",
-  "license": "Freeware",
-  "url": "https://github.com/cumany/Morz/releases/download/v0.1.18/Morz_0.1.18_x64-setup.exe",
-  "pre_install": [
-    "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
-    "if (-not $installer) { throw 'Morz NSIS installer not found.' }",
-    "$extractDir = Join-Path $dir 'extracted'",
-    "New-Item -ItemType Directory -Path $extractDir -Force | Out-Null",
-    "7z x $installer.FullName \"-o$extractDir\" -y | Out-Null",
-    "if ($LASTEXITCODE -ne 0) { throw 'Failed to extract Morz NSIS installer.' }",
-    "$exe = Join-Path $extractDir 'morz.exe'",
-    "if (-not (Test-Path $exe)) { throw 'morz.exe not found in extracted installer.' }",
-    "Move-Item $exe $dir -Force",
-    "Remove-Item $extractDir -Recurse -Force",
-    "Remove-Item $installer.FullName -Force"
-  ],
-  "bin": [
-    [
-      "morz.exe",
-      "morz"
-    ]
-  ],
-  "shortcuts": [
-    [
-      "morz.exe",
-      "Morz"
-    ]
-  ],
-  "checkver": {
-    "github": "https://github.com/cumany/Morz"
-  },
-  "autoupdate": {
-    "url": "https://github.com/cumany/Morz/releases/download/v$version/Morz_$version_x64-setup.exe"
-  }
+    "version": "0.1.19",
+    "description": "Markdown knowledge management editor with bidirectional links and knowledge graph",
+    "homepage": "https://github.com/cumany/Morz",
+    "license": "Freeware",
+    "url": "https://github.com/cumany/Morz/releases/download/v0.1.19/Morz_0.1.19_x64-setup.exe",
+    "pre_install": [
+        "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
+        "if (-not $installer) { throw 'Morz NSIS installer not found.' }",
+        "$extractDir = Join-Path $dir 'extracted'",
+        "New-Item -ItemType Directory -Path $extractDir -Force | Out-Null",
+        "7z x $installer.FullName \"-o$extractDir\" -y | Out-Null",
+        "if ($LASTEXITCODE -ne 0) { throw 'Failed to extract Morz NSIS installer.' }",
+        "$exe = Join-Path $extractDir 'morz.exe'",
+        "if (-not (Test-Path $exe)) { throw 'morz.exe not found in extracted installer.' }",
+        "Move-Item $exe $dir -Force",
+        "Remove-Item $extractDir -Recurse -Force",
+        "Remove-Item $installer.FullName -Force"
+    ],
+    "bin": [
+        [
+            "morz.exe",
+            "morz"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "morz.exe",
+            "Morz"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/cumany/Morz"
+    },
+    "autoupdate": {
+        "url": "https://github.com/cumany/Morz/releases/download/v$version/Morz_$version_x64-setup.exe"
+    }
 }
