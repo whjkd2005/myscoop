@@ -5,8 +5,7 @@
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2.exe#/arke.exe",
-      "hash": "6dcf0cdea8b5e737d18a535c1ed1ce9a4e568926e33b2078e3db3dcaba6ff7ed"
+      "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2.exe#/arke.exe"
     }
   },
   "bin": "arke.exe",
@@ -34,10 +33,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/arke.exe",
-        "hash": {
-          "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe.sha256"
-        }
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/arke.exe"
       }
     }
   }

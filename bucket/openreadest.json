@@ -6,8 +6,7 @@
   "depends": "7zip",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/luyishui/OpenReadest/releases/download/v0.9.105/OpenReadest_0.9.105_x64-setup.exe",
-      "hash": ""
+      "url": "https://github.com/luyishui/OpenReadest/releases/download/v0.9.105/OpenReadest_0.9.105_x64-setup.exe"
     }
   },
   "pre_install": [

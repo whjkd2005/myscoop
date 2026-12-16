@@ -8,8 +8,7 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.12.09/Winhance.Installer.exe",
-      "hash": ""
+      "url": "https://github.com/memstechtips/Winhance/releases/download/v26.12.09/Winhance.Installer.exe"
     }
   },
   "innosetup": true,

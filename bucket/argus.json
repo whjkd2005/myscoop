@@ -11,7 +11,6 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/Ray-lea/Argus/releases/download/v0.8.0/Argus_0.8.0_x64.exe#/Argus.exe",
-      "hash": "aab5684c060dbc1b5c0b484f1f2ffd3f479a34a2e5abd0d725035f9f32ccd4a6",
       "bin": "Argus.exe",
       "shortcuts": [
         [
@@ -27,11 +26,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe",
-        "hash": {
-          "url": "$baseurl/SHA256SUMS.txt",
-          "regex": "([a-fA-F0-9]{64})\\s+Argus_$version_x64\\.exe"
-        }
+        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe"
       }
     }
   }

@@ -12,7 +12,6 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/download/v2026.12.15.4/DSHU-2026.12.15.4-win-x64.exe#/dl.7z",
-      "hash": "384953d8eabc162e48c72e44367141d92ad91060a5d856f003d92c11f92c8a08",
       "bin": "DeepSeek Harness Uncensored.exe",
       "shortcuts": [
         [

@@ -5,8 +5,7 @@
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/t8y2/motty/releases/download/v0.4.82/motty-0.4.82-windows-amd64.zip",
-      "hash": ""
+      "url": "https://github.com/t8y2/motty/releases/download/v0.4.82/motty-0.4.82-windows-amd64.zip"
     }
   },
   "bin": "motty.exe",

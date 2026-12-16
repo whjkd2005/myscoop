@@ -5,8 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip",
-            "hash": "c866fa8c3dba8a27dcf70b892357df9afc6bb657d5c46536f5295719f535da53"
+            "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip"
         }
     },
     "bin": "YesPlayMusic.exe",

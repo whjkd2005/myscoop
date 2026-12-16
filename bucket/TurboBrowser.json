@@ -8,8 +8,7 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.94/Turbo_158.0.8127.94_portable.7z",
-      "hash": ""
+      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.94/Turbo_158.0.8127.94_portable.7z"
     }
   },
   "extract_dir": "",

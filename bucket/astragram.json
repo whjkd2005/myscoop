@@ -5,8 +5,7 @@
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.2.3/AstraGram-v7.5.2.3-win-x64.zip",
-      "hash": "3ccc087720b83c56f2b2aeb5fd95e84bab508116beb3979988279311ed80ecbf"
+      "url": "https://github.com/Kindness-Net/AstraGram-Desktop/releases/download/v7.5.2.3/AstraGram-v7.5.2.3-win-x64.zip"
     }
   },
   "bin": "AstraGram.exe",

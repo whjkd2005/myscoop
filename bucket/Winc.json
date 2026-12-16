@@ -5,8 +5,7 @@
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.601/Winc-0.3.601-windows-x64-portable.zip",
-      "hash": "5c16db588df0670c7322e48a98fb14d724427097a3aee09338c60850867f82a1"
+      "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.601/Winc-0.3.601-windows-x64-portable.zip"
     }
   },
   "bin": [
@@ -32,9 +31,6 @@
       "64bit": {
         "url": "https://github.com/DEEIX-AI/Winc/releases/download/v$version/Winc-$version-windows-x64-portable.zip"
       }
-    },
-    "hash": {
-      "url": "$baseurl/SHA256SUMS"
     }
   }
 }

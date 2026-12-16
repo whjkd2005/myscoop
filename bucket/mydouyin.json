@@ -11,7 +11,6 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.18/MyDouyin.exe",
-      "hash": "d50dade6ca72915508397f632f58efc561b5ca2d28b1dab2f30795a72c22f57b",
       "bin": "MyDouyin.exe",
       "shortcuts": [
         [

@@ -4,7 +4,6 @@
   "homepage": "https://github.com/cumany/Morz",
   "license": "Freeware",
   "url": "https://github.com/cumany/Morz/releases/download/v0.1.18/Morz_0.1.18_x64-setup.exe",
-  "hash": "",
   "pre_install": [
     "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
     "if (-not $installer) { throw 'Morz NSIS installer not found.' }",
