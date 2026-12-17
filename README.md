@@ -3,7 +3,7 @@
 | Name | Version | Description |
 | :--- | :--- | :--- |
 | arcmd | 0.9.4 | ArcMD：开源 Markdown 编辑器（原生 MyGo） |
-| argus | 0.8.0 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| argus | 0.9.1 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
 | Arke | 0.13.2 | A file explorer for Windows that never freezes |
 | astragram | 7.5.3 | An enhanced version of a modern and aesthetically pleasing Telegram client |
 | bilibili-downloader | 0.9.0 | BiliFlow（bilibili-downloader）：B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕与弹幕（Python + PySide6） |
@@ -21,9 +21,9 @@
 | misterdownloadmanager | 0.6.0 | Open-source download manager for Windows |
 | moekoe-music | 1.7.3 | 一款开源简洁高颜值的酷狗第三方客户端 / An open-source, concise, and aesthetically pleasing third-party client for KuGou |
 | morz | 0.1.19 | Markdown knowledge management editor with bidirectional links and knowledge graph |
-| motty | 0.4.88 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
+| motty | 0.4.90 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
 | mpv-yaozhi | 1.1.7-2 | mpv-Yaozhi 高画质中文交互整合版 mpv 播放器 |
-| mydouyin | 0.3.21 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
+| mydouyin | 0.3.22 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
 | mygo-music | 0.1.27 | 原生桌面音乐播放器，支持通过插件扩展音乐服务 |
 | nomo | 0.7.9 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
 | omp-studio | 0.2.18 | OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi) |
@@ -37,11 +37,11 @@
 | studyword | 0.3.0 | StudyWord：扇贝单词桌面浮窗，把今天要学和到期复习的词放到屏幕角落（Electron） |
 | super-clash | 1.7.0 | Super Clash：基于 Clash Verge Rev 与 Mihomo 内核的桌面分流客户端，可按应用与网站指定各自的网络出口（Tauri + Rust） |
 | TurboBrowser | 158.0.8127.94 | Turbo Browser |
-| vellora | 0.5.0 | A Markdown reader and editor for Windows and Linux |
+| vellora | 0.5.1 | A Markdown reader and editor for Windows and Linux |
 | vivapad | 1.1.7 | 轻量、快速的跨平台原生文本与日志编辑器 |
 | Winc | 0.3.601 | A lighter, faster, more comfortable desktop editor |
 | winhance | 26.12.09 | Windows debloat, optimization and customization utility |
-| winshun | 0.98.0 | Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索 |
+| winshun | 0.98.2 | Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索 |
 | YesPlayMusic | 3.1.1 | 高颜值的第三方网易云音乐播放器 |
 | yourown-live | 0.1.24 | 跨平台直播观看平台，支持虎牙 / 斗鱼 / B站 / 抖音，纯净直连无广告 |
 | yuyue | 0.3.0 | 语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地） |

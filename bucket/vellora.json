@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "description": "A Markdown reader and editor for Windows and Linux",
     "homepage": "https://github.com/mirad-tech/vellora",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mirad-tech/vellora/releases/download/v0.5.0/Vellora-0.5.0-portable-x64.zip",
-            "extract_dir": "Vellora-0.5.0-portable"
+            "url": "https://github.com/mirad-tech/vellora/releases/download/v0.5.1/Vellora-0.5.1-portable-x64.zip",
+            "extract_dir": "Vellora-0.5.1-portable"
         }
     },
     "bin": "vellora.exe",
