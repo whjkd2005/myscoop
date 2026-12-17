@@ -1,47 +1,47 @@
 {
-  "version": "0.96.0",
-  "description": "Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索",
-  "homepage": "https://github.com/LingCore/WinShun",
-  "license": "MIT",
-  "notes": [
-    "The index service is not installed by Scoop: without it Win顺 indexes the folders you pick.",
-    "For whole-disk search, turn it on in Settings > Search scope > Disks > Index method (Windows asks for administrator rights).",
-    "索引服务不随 Scoop 安装；要索引整个磁盘，到 设置 > 搜索范围 > 磁盘 > 索引方式 里开启。"
-  ],
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/LingCore/WinShun/releases/download/v0.96.0/WinShun-0.96.0-x64-portable.zip"
-    }
-  },
-  "extract_dir": "WinShun",
-  "bin": "bin\\ws.exe",
-  "shortcuts": [
-    [
-      "WinShun.exe",
-      "WinShun"
-    ]
-  ],
-  "persist": "data",
-  "pre_uninstall": [
-    "# Scoop also runs this on `scoop update`; only an uninstall takes the registrations back.",
-    "if ($cmd -eq 'uninstall') {",
-    "    $exe = \"$dir\\WinShun.exe\"",
-    "    if ([version](Get-Item $exe).VersionInfo.FileVersion -gt [version]'0.18.0.0') {",
-    "        $report = Join-Path $env:TEMP 'winshun-cleanup.txt'",
-    "        Start-Process $exe -ArgumentList '--uninstall-cleanup' -Wait -WindowStyle Hidden -RedirectStandardOutput $report",
-    "        if (Test-Path $report) {",
-    "            Get-Content $report -Encoding UTF8 | ForEach-Object { Write-Host $_ }",
-    "            Remove-Item $report -Force",
-    "        }",
-    "    }",
-    "}"
-  ],
-  "checkver": "github",
-  "autoupdate": {
+    "version": "0.98.0",
+    "description": "Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索",
+    "homepage": "https://github.com/LingCore/WinShun",
+    "license": "MIT",
+    "notes": [
+        "The index service is not installed by Scoop: without it Win顺 indexes the folders you pick.",
+        "For whole-disk search, turn it on in Settings > Search scope > Disks > Index method (Windows asks for administrator rights).",
+        "索引服务不随 Scoop 安装；要索引整个磁盘，到 设置 > 搜索范围 > 磁盘 > 索引方式 里开启。"
+    ],
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/LingCore/WinShun/releases/download/v$version/WinShun-$version-x64-portable.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/LingCore/WinShun/releases/download/v0.98.0/WinShun-0.98.0-x64-portable.zip"
+        }
+    },
+    "extract_dir": "WinShun",
+    "bin": "bin\\ws.exe",
+    "shortcuts": [
+        [
+            "WinShun.exe",
+            "WinShun"
+        ]
+    ],
+    "persist": "data",
+    "pre_uninstall": [
+        "# Scoop also runs this on `scoop update`; only an uninstall takes the registrations back.",
+        "if ($cmd -eq 'uninstall') {",
+        "    $exe = \"$dir\\WinShun.exe\"",
+        "    if ([version](Get-Item $exe).VersionInfo.FileVersion -gt [version]'0.18.0.0') {",
+        "        $report = Join-Path $env:TEMP 'winshun-cleanup.txt'",
+        "        Start-Process $exe -ArgumentList '--uninstall-cleanup' -Wait -WindowStyle Hidden -RedirectStandardOutput $report",
+        "        if (Test-Path $report) {",
+        "            Get-Content $report -Encoding UTF8 | ForEach-Object { Write-Host $_ }",
+        "            Remove-Item $report -Force",
+        "        }",
+        "    }",
+        "}"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/LingCore/WinShun/releases/download/v$version/WinShun-$version-x64-portable.zip"
+            }
+        }
     }
-  }
 }
