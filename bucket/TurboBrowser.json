@@ -1,33 +1,33 @@
 {
-  "version": "158.0.8127.94",
-  "description": "Turbo Browser",
-  "homepage": "https://github.com/tbrowser/Turbo-Browser",
-  "license": {
-    "identifier": "Freeware",
-    "url": "https://www.tbrowser.cn/"
-  },
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.94/Turbo_158.0.8127.94_portable.7z"
-    }
-  },
-  "extract_dir": "",
-  "bin": "turbo.exe",
-  "shortcuts": [
-    [
-      "turbo.exe",
-      "Turbo Browser"
-    ]
-  ],
-  "persist": "User Data",
-  "checkver": {
-    "github": "https://github.com/tbrowser/Turbo-Browser"
-  },
-  "autoupdate": {
+    "version": "158.0.8127.96",
+    "description": "Turbo Browser",
+    "homepage": "https://github.com/tbrowser/Turbo-Browser",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://www.tbrowser.cn/"
+    },
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/$version/Turbo_$version_portable.7z"
-      }
+        "64bit": {
+            "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/158.0.8127.96/Turbo_158.0.8127.96_portable.7z"
+        }
+    },
+    "extract_dir": "",
+    "bin": "turbo.exe",
+    "shortcuts": [
+        [
+            "turbo.exe",
+            "Turbo Browser"
+        ]
+    ],
+    "persist": "User Data",
+    "checkver": {
+        "github": "https://github.com/tbrowser/Turbo-Browser"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/tbrowser/Turbo-Browser/releases/download/$version/Turbo_$version_portable.7z"
+            }
+        }
     }
-  }
 }
