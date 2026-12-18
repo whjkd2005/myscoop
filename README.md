@@ -1,4 +1,4 @@
-## 应用清单（共 43 个）
+## 应用清单（共 44 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -30,6 +30,7 @@
 | pebrel | 2.6.81 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
 | quillite-markdown | 3.5.0 | 轻量、本地优先的 Markdown 阅读器与编辑器 |
 | reims-go | 0.3.0 | Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu） |
+| rscode | 1.151.0.4 | RSCode：用 Rust 重写的 Visual Studio Code，兼容 VS Code 的设置、快捷键与扩展（GPUI + Bun） |
 | rtm | 0.7.1 | A fast replacement for the Windows Task Manager, with a live meter in the taskbar |
 | siyuan-patch | 3.9.0 | 思源笔记本地VIP (功能特性)(第三方 S3 数据同步) |
 | sodam | 0.4.3 | SodaM - 基于 GPUI + libresoda 的原生汽水音乐客户端 |
