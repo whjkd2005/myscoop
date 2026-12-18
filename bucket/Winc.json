@@ -1,36 +1,36 @@
 {
-  "version": "0.3.601",
-  "description": "A lighter, faster, more comfortable desktop editor",
-  "homepage": "https://winc.si",
-  "license": "GPL-3.0-or-later",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.601/Winc-0.3.601-windows-x64-portable.zip"
-    }
-  },
-  "bin": [
-    [
-      "winc.exe",
-      "winc",
-      "--launcher"
-    ]
-  ],
-  "shortcuts": [
-    [
-      "winc.exe",
-      "Winc"
-    ]
-  ],
-  "persist": "data",
-  "notes": "Settings and state are kept in the persisted 'data' folder. Update with: scoop update winc",
-  "checkver": {
-    "github": "https://github.com/DEEIX-AI/Winc"
-  },
-  "autoupdate": {
+    "version": "0.3.798",
+    "description": "A lighter, faster, more comfortable desktop editor",
+    "homepage": "https://winc.si",
+    "license": "GPL-3.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/DEEIX-AI/Winc/releases/download/v$version/Winc-$version-windows-x64-portable.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.798/Winc-0.3.798-windows-x64-portable.zip"
+        }
+    },
+    "bin": [
+        [
+            "winc.exe",
+            "winc",
+            "--launcher"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "winc.exe",
+            "Winc"
+        ]
+    ],
+    "persist": "data",
+    "notes": "Settings and state are kept in the persisted 'data' folder. Update with: scoop update winc",
+    "checkver": {
+        "github": "https://github.com/DEEIX-AI/Winc"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/DEEIX-AI/Winc/releases/download/v$version/Winc-$version-windows-x64-portable.zip"
+            }
+        }
     }
-  }
 }
