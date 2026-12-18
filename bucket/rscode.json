@@ -1,0 +1,36 @@
+{
+  "version": "1.151.0.4",
+  "description": "RSCode：用 Rust 重写的 Visual Studio Code，兼容 VS Code 的设置、快捷键与扩展（GPUI + Bun）",
+  "homepage": "https://github.com/rokartur/rscode",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-win32-x64.zip"
+    }
+  },
+  "bin": "bin\\rscode.cmd",
+  "shortcuts": [
+    [
+      "rscode.exe",
+      "RSCode"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/rokartur/rscode"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/rokartur/rscode/releases/download/v$version/RSCode-$version-win32-x64.zip"
+      }
+    }
+  },
+  "notes": [
+    "便携 zip 解压即用（免安装器），压缩包根目录直接包含 rscode.exe、bun.exe、bin\\rscode.cmd 与 resources\\app，无额外版本目录。",
+    "数据目录：%USERPROFILE%\\.rscode（设置、扩展、缓存与状态），位于安装目录之外，升级/卸载不会丢失，无需 persist；旧版 .vsrustium 首次启动会自动迁移。",
+    "命令行入口：rscode（Scoop shim 指向 bin\\rscode.cmd，即上游安装版的 CLI）；GUI 入口为 rscode.exe 或快捷方式。",
+    "当前版本 Windows 仅发布 x64 便携包；ARM64 设备需回退 v1.151.0.3 或使用上游其他资产。",
+    "应用内「检查更新」只会在浏览器打开下载页，不会自动安装；用 Scoop 管版本可执行 `scoop update rscode`。",
+    "按本桶策略省略 hash；需要校验可对照上游 Release 资产摘要。"
+  ]
+}
