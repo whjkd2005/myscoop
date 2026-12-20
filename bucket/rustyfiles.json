@@ -1,0 +1,33 @@
+{
+    "version": "1.3.1",
+    "description": "RustyFiles：用 Rust 编写的 Windows / macOS 文件管理器，标签页、双窗格、压缩包当文件夹、Quick Look 式预览，专注「永不卡死」，Velopack 便携版",
+    "homepage": "https://github.com/gelenmedya/rustyfiles",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.3.1/rustyfiles-win-Portable.zip"
+        }
+    },
+    "bin": "rustyfiles.exe",
+    "shortcuts": [
+        [
+            "rustyfiles.exe",
+            "RustyFiles"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v$version/rustyfiles-win-Portable.zip"
+            }
+        }
+    },
+    "notes": [
+        "便携包结构：压缩包根层是 Velopack 启动器 rustyfiles.exe（配 Update.exe 与 .portable 标记），真实程序在 current\\ 下（rustyfiles.exe、directlook.exe、rustyfiles-shellguard.exe 等），所以不设 extract_dir，bin 指向根层启动器。",
+        "首次运行由 Velopack 启动器从 current\\ 拉起程序；升级请用 `scoop update rustyfiles`，应用内自更新请不要指向 scoop 目录。",
+        "shell 集成（rustyfiles-shellguard.exe）与提权助手（rustyfiles-elevated.exe）会写入资源管理器右键/默认打开方式的注册表项；在应用设置里开启的话，卸载前请先在应用内关闭集成，scoop 卸载不会回收这些外部注册表项。",
+        "当前版本 Windows 侧发布 x64 与 arm64 两套资产，本清单只覆盖 x64 便携包；arm64 未纳入。",
+        "按本桶策略省略 hash；需要校验可对照上游 Release 资产摘要（官方提供 RELEASES / releases.win.json）。"
+    ]
+}
