@@ -1,0 +1,36 @@
+{
+  "version": "0.0.53",
+  "description": "Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS）",
+  "homepage": "https://github.com/Alpenl/iris",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Alpenl/iris/releases/download/v0.0.53/Iris-0.0.53-windows-x86_64.zip"
+    }
+  },
+  "extract_dir": "Iris",
+  "bin": "iris.exe",
+  "shortcuts": [
+    [
+      "iris.exe",
+      "Iris"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Alpenl/iris/releases/download/v$version/Iris-$version-windows-x86_64.zip"
+      }
+    }
+  },
+  "notes": [
+    "便携 zip 解压即用（免安装器），压缩包内只有一层 Iris\\ 目录，程序与 libmpv / ffmpeg / libass 等 DLL 都在这一层，另附 compliance\\ 许可证与对应源码说明。",
+    "数据目录在 %APPDATA%\\Iris（settings.conf、keymap.json、presets.json、locations.json、插件凭证、iris.log 与 events.jsonl），位于安装目录之外，升级/卸载不删除，因此不需要 persist；可用环境变量 IRIS_SETTINGS 指定其它路径。",
+    "Iris 自带 Ed25519 签名的自更新器，scoop 目录下升级请用 `scoop update iris`；在 设置 → 软件版本与自动更新 里把「自动更新」设为关闭，避免应用内自更新与 scoop 管版本冲突。",
+    "首次运行可能被 SmartScreen 拦下（上游未做代码签名），按上游安装指南放行即可。",
+    "文件关联（Software\\Classes\\Iris.Media）由应用内设置开启，卸载 scoop 包不会回收这些注册表项，开启过请先在应用内关闭关联。",
+    "上游 Windows 仅发布 x86_64 资产，macOS 的 arm64 / x86_64 包不适用 scoop，未纳入。",
+    "按本桶策略省略 hash；需要校验可对照上游 Release 的 latest.json / 资产摘要。"
+  ]
+}
