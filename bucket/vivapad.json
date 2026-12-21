@@ -1,11 +1,11 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.3",
     "description": "轻量、快速的跨平台原生文本与日志编辑器",
     "homepage": "https://cnb.cool/caichangqing1120/vivapad",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/download/v1.2.0/vivapad-1.2.0-windows-amd64.zip"
+            "url": "https://cnb.cool/caichangqing1120/vivapad/-/releases/download/v1.2.3/vivapad-1.2.3-windows-amd64.zip"
         }
     },
     "bin": [

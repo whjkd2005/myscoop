@@ -1,36 +1,36 @@
 {
-  "version": "0.3.0",
-  "description": "StudyWord：扇贝单词桌面浮窗，把今天要学和到期复习的词放到屏幕角落（Electron）",
-  "homepage": "https://github.com/Xin-Felix/studyword",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Xin-Felix/studyword/releases/download/v0.3.0/StudyWord-0.3.0-win-x64.zip"
-    }
-  },
-  "bin": "StudyWord.exe",
-  "shortcuts": [
-    [
-      "StudyWord.exe",
-      "StudyWord"
-    ]
-  ],
-  "checkver": {
-    "github": "https://github.com/Xin-Felix/studyword"
-  },
-  "autoupdate": {
+    "version": "0.4.1",
+    "description": "StudyWord：扇贝单词桌面浮窗，把今天要学和到期复习的词放到屏幕角落（Electron）",
+    "homepage": "https://github.com/Xin-Felix/studyword",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/Xin-Felix/studyword/releases/download/v$version/StudyWord-$version-win-x64.zip"
-      }
-    }
-  },
-  "notes": [
-    "便携解包：官方 win-x64.zip 为 Electron 打包的免安装版，解压即用，运行 StudyWord.exe。",
-    "数据目录：%APPDATA%\\StudyWord（登录凭据、词库、学习记录），不在安装目录，故无需 persist，升级不会丢。",
-    "未签名：首次运行会有 SmartScreen 提示，点「更多信息 → 仍要运行」。",
-    "应用内「检查更新」只读 GitHub 版本号并用浏览器打开下载页，不会自动安装；用 Scoop 管版本可用 scoop update studyword。",
-    "上游另有 win-x64 NSIS 安装包与 macOS arm64 dmg，本清单取 win-x64 便携 zip。",
-    "按本桶策略省略 hash；可对照上游 Release 资产的 sha256 digest。"
-  ]
+        "64bit": {
+            "url": "https://github.com/Xin-Felix/studyword/releases/download/v0.4.1/StudyWord-0.4.1-win-x64.zip"
+        }
+    },
+    "bin": "StudyWord.exe",
+    "shortcuts": [
+        [
+            "StudyWord.exe",
+            "StudyWord"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Xin-Felix/studyword"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Xin-Felix/studyword/releases/download/v$version/StudyWord-$version-win-x64.zip"
+            }
+        }
+    },
+    "notes": [
+        "便携解包：官方 win-x64.zip 为 Electron 打包的免安装版，解压即用，运行 StudyWord.exe。",
+        "数据目录：%APPDATA%\\StudyWord（登录凭据、词库、学习记录），不在安装目录，故无需 persist，升级不会丢。",
+        "未签名：首次运行会有 SmartScreen 提示，点「更多信息 → 仍要运行」。",
+        "应用内「检查更新」只读 GitHub 版本号并用浏览器打开下载页，不会自动安装；用 Scoop 管版本可用 scoop update studyword。",
+        "上游另有 win-x64 NSIS 安装包与 macOS arm64 dmg，本清单取 win-x64 便携 zip。",
+        "按本桶策略省略 hash；可对照上游 Release 资产的 sha256 digest。"
+    ]
 }
