@@ -1,4 +1,4 @@
-## 应用清单（共 45 个）
+## 应用清单（共 46 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -15,6 +15,7 @@
 | finallyshell | 0.6.0 | 原生 SSH/SFTP 桌面客户端，采用类似 FinalShell 的布局 |
 | gtweak | 5.5.8 | Portable tool for Windows setup, optimization and customization |
 | hydra | 1.2.0 | A fast, resilient, multi-source file retriever and download engine. |
+| iris | 0.0.53 | Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS） |
 | markstack | 1.2.20 | 墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先） |
 | md3Music | 6.5.0 | 基于酷狗音乐 API 的 Material 3 音乐播放器 |
 | melodia | 2.5.5 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
