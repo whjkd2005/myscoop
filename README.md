@@ -1,4 +1,4 @@
-## 应用清单（共 46 个）
+## 应用清单（共 47 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -26,6 +26,7 @@
 | mpv-yaozhi | 1.1.7-2 | mpv-Yaozhi 高画质中文交互整合版 mpv 播放器 |
 | mydouyin | 0.3.32 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
 | mygo-music | 0.1.27 | 原生桌面音乐播放器，支持通过插件扩展音乐服务 |
+| MyPlayerGO | 0.0.21 | MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单 |
 | nomo | 0.8.0 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
 | omp-studio | 0.2.21 | OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi) |
 | pebrel | 2.6.81 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
