@@ -1,35 +1,35 @@
 {
-  "version": "2.7.020604",
-  "description": "EasyTier EUI - EasyTier graphical user interface",
-  "homepage": "https://github.com/710850609/EasyTier-EUI",
-  "license": "Apache-2.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/710850609/EasyTier-EUI/releases/download/2.7.020604/EasyTier-EUI-windows-x86_64-2.7.020604.zip"
-    }
-  },
-  "extract_dir": "EasyTier-EUI",
-  "bin": [
-    [
-      "EasyTier-EUI.exe",
-      "easytier-eui"
-    ]
-  ],
-  "shortcuts": [
-    [
-      "EasyTier-EUI.exe",
-      "EasyTier EUI"
-    ]
-  ],
-  "checkver": {
-    "github": "https://github.com/710850609/EasyTier-EUI"
-  },
-  "autoupdate": {
+    "version": "3.0.020701",
+    "description": "EasyTier EUI - EasyTier graphical user interface",
+    "homepage": "https://github.com/710850609/EasyTier-EUI",
+    "license": "Apache-2.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/710850609/EasyTier-EUI/releases/download/$version/EasyTier-EUI-windows-x86_64-$version.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/710850609/EasyTier-EUI/releases/download/3.0.020701/EasyTier-EUI-windows-x86_64-3.0.020701.zip"
+        }
     },
-    "extract_dir": "EasyTier-EUI"
-  }
+    "extract_dir": "EasyTier-EUI",
+    "bin": [
+        [
+            "EasyTier-EUI.exe",
+            "easytier-eui"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "EasyTier-EUI.exe",
+            "EasyTier EUI"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/710850609/EasyTier-EUI"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/710850609/EasyTier-EUI/releases/download/$version/EasyTier-EUI-windows-x86_64-$version.zip"
+            }
+        },
+        "extract_dir": "EasyTier-EUI"
+    }
 }
