@@ -1,37 +1,37 @@
 {
-  "version": "0.0.21",
-  "description": "MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单",
-  "homepage": "https://github.com/WhiteBr1ck/MyPlayerGO",
-  "license": "GPL-3.0-or-later",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.0.21/MyPlayerGO-0.0.21-windows-x64-setup.exe"
-    }
-  },
-  "bin": "MyPlayerGO.exe",
-  "shortcuts": [
-    [
-      "MyPlayerGO.exe",
-      "MyPlayerGO"
-    ]
-  ],
-  "innosetup": true,
-  "checkver": {
-    "github": "https://github.com/WhiteBr1ck/MyPlayerGO"
-  },
-  "autoupdate": {
+    "version": "0.0.22",
+    "description": "MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单",
+    "homepage": "https://github.com/WhiteBr1ck/MyPlayerGO",
+    "license": "GPL-3.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v$version/MyPlayerGO-$version-windows-x64-setup.exe"
-      }
-    }
-  },
-  "notes": [
-    "Inno Setup 安装器（Inno Setup 7）：Scoop 的 innosetup:true 走 innounp 解包，把 {app} 里的文件解到 $dir（MyPlayerGO.exe、runtime\\ 等），不运行安装器、不写注册表；卸载删目录即可。",
-    "用户数据在 %APPDATA%\\MyPlayerGO（设置、播放记录、媒体服务器、刮削缓存、扩展插件），不在安装目录，升级/卸载不会丢；可在 设置 › 关于 里迁移数据目录（datadir.txt）。",
-    "应用默认每 3 天自动检查更新，发现新版会下载并静默运行官方安装器升级到默认目录；用 Scoop 管版本时请在 设置 › 关于 关闭自动更新，改用 scoop update MyPlayerGO。",
-    "Windows 版依赖系统自带的 WebView2 运行时（Windows 11 默认内置）；安装器里的文件关联与桌面快捷方式任务未运行，快捷方式由本清单 shortcuts 创建。",
-    "当前版本 Windows 只发布 x64 安装包（另有 macOS arm64 dmg），本清单只覆盖 64bit。",
-    "按本桶策略省略 hash；需要校验可对照上游 Release 资产的 sha256 digest。"
-  ]
+        "64bit": {
+            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.0.22/MyPlayerGO-0.0.22-windows-x64-setup.exe"
+        }
+    },
+    "bin": "MyPlayerGO.exe",
+    "shortcuts": [
+        [
+            "MyPlayerGO.exe",
+            "MyPlayerGO"
+        ]
+    ],
+    "innosetup": true,
+    "checkver": {
+        "github": "https://github.com/WhiteBr1ck/MyPlayerGO"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v$version/MyPlayerGO-$version-windows-x64-setup.exe"
+            }
+        }
+    },
+    "notes": [
+        "Inno Setup 安装器（Inno Setup 7）：Scoop 的 innosetup:true 走 innounp 解包，把 {app} 里的文件解到 $dir（MyPlayerGO.exe、runtime\\ 等），不运行安装器、不写注册表；卸载删目录即可。",
+        "用户数据在 %APPDATA%\\MyPlayerGO（设置、播放记录、媒体服务器、刮削缓存、扩展插件），不在安装目录，升级/卸载不会丢；可在 设置 › 关于 里迁移数据目录（datadir.txt）。",
+        "应用默认每 3 天自动检查更新，发现新版会下载并静默运行官方安装器升级到默认目录；用 Scoop 管版本时请在 设置 › 关于 关闭自动更新，改用 scoop update MyPlayerGO。",
+        "Windows 版依赖系统自带的 WebView2 运行时（Windows 11 默认内置）；安装器里的文件关联与桌面快捷方式任务未运行，快捷方式由本清单 shortcuts 创建。",
+        "当前版本 Windows 只发布 x64 安装包（另有 macOS arm64 dmg），本清单只覆盖 64bit。",
+        "按本桶策略省略 hash；需要校验可对照上游 Release 资产的 sha256 digest。"
+    ]
 }

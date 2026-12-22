@@ -1,5 +1,5 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu）",
     "homepage": "https://reims.dev/en",
     "license": "Apache-2.0",
@@ -13,7 +13,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.3.0/reims-go-v0.3.0-windows-amd64.exe#/reims-go.exe"
+            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.3.1/reims-go-v0.3.1-windows-amd64.exe#/reims-go.exe"
         }
     },
     "bin": "reims-go.exe",
