@@ -1,0 +1,33 @@
+{
+    "version": "0.1.4",
+    "description": "RustShell：用 Rust 开发的 Windows x64 SSH 终端客户端（工作区布局，WebView2 + xterm.js）",
+    "homepage": "https://github.com/YouTH996/rust-shell",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/YouTH996/rust-shell/releases/download/0.1.4/RustShell-0.1.4-windows-x64.zip"
+        }
+    },
+    "bin": "RustShell.exe",
+    "shortcuts": [
+        [
+            "RustShell.exe",
+            "RustShell"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/YouTH996/rust-shell/releases/download/$version/RustShell-$version-windows-x64.zip"
+            }
+        }
+    },
+    "notes": [
+        "便携 zip 解压即用（免安装器），压缩包根层即程序目录：RustShell.exe、WebView2Loader.dll、README.md、preview.png 与随附的 .LICENSE 文件，无版本号子目录，所以不设 extract_dir。",
+        "运行环境为带 Windows PowerShell、ConPTY 和 Microsoft Edge WebView2 Runtime 的 Windows 10/11 x64；WebView2Loader.dll 必须与 RustShell.exe 保持同目录。",
+        "数据目录：%LOCALAPPDATA%\\RustShell（连接资料、常用命令、终端偏好、known_hosts.json 及 edit 临时副本），位于安装目录之外，升级/卸载不会丢失，无需 persist；SSH 密码由当前 Windows 用户的凭据管理器托管。",
+        "当前版本 Windows 仅发布 x64 资产，未发布 arm64；上游未做代码签名，首次运行可能被 SmartScreen 拦下。",
+        "按本桶策略省略 hash；需要校验可对照上游 Release 资产摘要。"
+    ]
+}
