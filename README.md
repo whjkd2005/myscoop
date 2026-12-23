@@ -1,4 +1,4 @@
-## 应用清单（共 47 个）
+## 应用清单（共 48 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -34,6 +34,7 @@
 | reims-go | 0.3.1 | Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu） |
 | rscode | 1.151.0.5 | RSCode：用 Rust 重写的 Visual Studio Code，兼容 VS Code 的设置、快捷键与扩展（GPUI + Bun） |
 | rtm | 0.7.1 | A fast replacement for the Windows Task Manager, with a live meter in the taskbar |
+| rust-shell | 0.1.4 | RustShell：用 Rust 开发的 Windows x64 SSH 终端客户端（工作区布局，WebView2 + xterm.js） |
 | rustyfiles | 1.3.3 | RustyFiles：用 Rust 编写的 Windows / macOS 文件管理器，标签页、双窗格、压缩包当文件夹、Quick Look 式预览，专注「永不卡死」，Velopack 便携版 |
 | siyuan-patch | 3.9.0 | 思源笔记本地VIP (功能特性)(第三方 S3 数据同步) |
 | sodam | 0.4.3 | SodaM - 基于 GPUI + libresoda 的原生汽水音乐客户端 |
