@@ -1,12 +1,12 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.1.24",
+    "version": "0.1.25",
     "description": "跨平台直播观看平台，支持虎牙 / 斗鱼 / B站 / 抖音，纯净直连无广告",
     "homepage": "https://github.com/Gyf0402/yourown-live",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Gyf0402/yourown-live/releases/download/v0.1.24/YourOwn-Live-0.1.24-win-x64-Portable.zip"
+            "url": "https://github.com/Gyf0402/yourown-live/releases/download/v0.1.25/YourOwn-Live-0.1.25-win-x64-Portable.zip"
         }
     },
     "bin": [

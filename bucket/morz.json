@@ -1,9 +1,9 @@
 {
-    "version": "0.1.21",
+    "version": "0.1.22",
     "description": "Markdown knowledge management editor with bidirectional links and knowledge graph",
     "homepage": "https://github.com/cumany/Morz",
     "license": "Freeware",
-    "url": "https://github.com/cumany/Morz/releases/download/v0.1.21/Morz_0.1.21_x64-setup.exe",
+    "url": "https://github.com/cumany/Morz/releases/download/v0.1.22/Morz_0.1.22_x64-setup.exe",
     "pre_install": [
         "$installer = Get-ChildItem $dir -Filter '*-setup.exe' | Select-Object -First 1",
         "if (-not $installer) { throw 'Morz NSIS installer not found.' }",

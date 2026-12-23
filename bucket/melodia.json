@@ -1,5 +1,5 @@
 {
-    "version": "2.7.0",
+    "version": "2.7.1",
     "description": "Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop）",
     "homepage": "https://rinchao0721.github.io/Melodia/",
     "license": "GPL-3.0-only",
@@ -13,7 +13,7 @@
     "extract_dir": "Melodia",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ShuiGongYU/Melodia/releases/download/v2.7.0/Melodia-v2.7.0-windows-x64.zip"
+            "url": "https://github.com/ShuiGongYU/Melodia/releases/download/v2.7.1/Melodia-v2.7.1-windows-x64.zip"
         }
     },
     "bin": "Melodia.exe",
