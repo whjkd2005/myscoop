@@ -1,0 +1,40 @@
+{
+    "version": "1.0.9",
+    "description": "Ziplyn：轻量跨平台的 Rust 原生桌面压缩包管理器，基于 Ziplark 多格式引擎与 CPUI 纯 CPU 渲染（零 WebView）",
+    "homepage": "https://github.com/Astral-Yang/ziplyn",
+    "license": "MIT",
+    "notes": [
+        "便携 zip 解压即用（免安装器）：压缩包只有一层 ziplyn-1.0.9-windows-x64\\ 目录（extract_dir），含 ziplyn.exe（GUI）、ziplark.exe（CLI）、ziplark-mcp.exe（MCP 服务端）与 LICENSE / NOTICE / README.md / THIRD_PARTY_LICENSES.md。",
+        "bin 暴露三个入口：ziplyn（桌面应用）、ziplark（命令行，如 ziplark list/extract/create/grep/diff/hash 与 ziplark shell-integration install）、ziplark-mcp（MCP 服务端，默认只读，--allow-write 开启写入）。开始菜单快捷方式指向 ziplyn.exe。",
+        "数据目录：%APPDATA%\\ziplyn\\preferences.json（仅语言与外观两项），位于安装目录之外，升级/卸载不会删除，无需 persist。",
+        "当前 Windows 资产只有 x64（portable zip / NSIS / MSI / MSIX），无 arm64。便携 zip 内 exe 的 PE 安全目录为空（未签名），首次运行可能被 SmartScreen 拦下。",
+        "应用启动时会检查 GitHub Releases 更新（系统 curl 只读请求），只会在浏览器打开下载页；用 Scoop 管版本可用 `scoop update ziplyn`。",
+        "按本桶策略省略 hash；需要校验可对照上游 Release 的 SHA256SUMS-windows.txt / 资产摘要。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Astral-Yang/ziplyn/releases/download/v1.0.9/Ziplyn-1.0.9-windows-x64-portable.zip"
+        }
+    },
+    "extract_dir": "ziplyn-1.0.9-windows-x64",
+    "bin": [
+        "ziplyn.exe",
+        "ziplark.exe",
+        "ziplark-mcp.exe"
+    ],
+    "shortcuts": [
+        [
+            "ziplyn.exe",
+            "Ziplyn"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Astral-Yang/ziplyn/releases/download/v$version/Ziplyn-$version-windows-x64-portable.zip"
+            }
+        },
+        "extract_dir": "ziplyn-$version-windows-x64"
+    }
+}
