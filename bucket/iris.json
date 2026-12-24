@@ -1,11 +1,11 @@
 {
-    "version": "0.0.60",
+    "version": "0.0.61",
     "description": "Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS）",
     "homepage": "https://github.com/Alpenl/iris",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Alpenl/iris/releases/download/v0.0.60/Iris-0.0.60-windows-x86_64.zip"
+            "url": "https://github.com/Alpenl/iris/releases/download/v0.0.61/Iris-0.0.61-windows-x86_64.zip"
         }
     },
     "extract_dir": "Iris",
