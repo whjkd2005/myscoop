@@ -1,4 +1,4 @@
-## 应用清单（共 48 个）
+## 应用清单（共 49 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -50,3 +50,4 @@
 | YesPlayMusic | 3.2.0 | 高颜值的第三方网易云音乐播放器 |
 | yourown-live | 0.1.25 | 跨平台直播观看平台，支持虎牙 / 斗鱼 / B站 / 抖音，纯净直连无广告 |
 | yuyue | 0.3.1 | 语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地） |
+| ziplyn | 1.0.9 | Ziplyn：轻量跨平台的 Rust 原生桌面压缩包管理器，基于 Ziplark 多格式引擎与 CPUI 纯 CPU 渲染（零 WebView） |
