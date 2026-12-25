@@ -1,11 +1,11 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单",
     "homepage": "https://github.com/WhiteBr1ck/MyPlayerGO",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.1.0/MyPlayerGO-0.1.0-windows-x64-setup.exe"
+            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.2.0/MyPlayerGO-0.2.0-windows-x64-setup.exe"
         }
     },
     "bin": "MyPlayerGO.exe",

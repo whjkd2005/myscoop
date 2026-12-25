@@ -1,5 +1,5 @@
 {
-    "version": "1.0.9",
+    "version": "1.1.0",
     "description": "Ziplyn：轻量跨平台的 Rust 原生桌面压缩包管理器，基于 Ziplark 多格式引擎与 CPUI 纯 CPU 渲染（零 WebView）",
     "homepage": "https://github.com/Astral-Yang/ziplyn",
     "license": "MIT",
@@ -13,7 +13,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Astral-Yang/ziplyn/releases/download/v1.0.9/Ziplyn-1.0.9-windows-x64-portable.zip"
+            "url": "https://github.com/Astral-Yang/ziplyn/releases/download/v1.1.0/Ziplyn-1.1.0-windows-x64-portable.zip"
         }
     },
     "extract_dir": "ziplyn-1.0.9-windows-x64",
