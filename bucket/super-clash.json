@@ -1,5 +1,5 @@
 {
-    "version": "1.7.1",
+    "version": "1.7.2",
     "description": "Super Clash：基于 Clash Verge Rev 与 Mihomo 内核的桌面分流客户端，可按应用与网站指定各自的网络出口（Tauri + Rust）",
     "homepage": "https://github.com/alexkwok213/super-clash",
     "license": "GPL-3.0-only",
@@ -12,7 +12,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alexkwok213/super-clash/releases/download/super-clash-1.7.1/Super.Clash_1.7.1_x64-setup.exe#/dl.7z"
+            "url": "https://github.com/alexkwok213/super-clash/releases/download/super-clash-1.7.2/Super.Clash_1.7.2_x64-setup.exe#/dl.7z"
         }
     },
     "bin": "super-clash.exe",
