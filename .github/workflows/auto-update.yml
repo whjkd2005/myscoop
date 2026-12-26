@@ -444,6 +444,31 @@ jobs:
                   }
               }
 
+              # Top-level autoupdate.extract_dir may coexist with an
+              # architecture-based autoupdate.url. Apply it here too,
+              # otherwise only the URL advances and extraction breaks.
+              $topAutoExtractDir =
+                  Get-PropertyValue `
+                      -Object $auto `
+                      -Name "extract_dir"
+
+              if ($topAutoExtractDir -is [string]) {
+                  $newTopExtractDir =
+                      Expand-AutoUpdateUrl `
+                          -Template $topAutoExtractDir `
+                          -Version $Version
+
+                  $oldTopExtractDir =
+                      Get-PropertyValue `
+                          -Object $Manifest `
+                          -Name "extract_dir"
+
+                  if ($oldTopExtractDir -ne $newTopExtractDir) {
+                      $Manifest.extract_dir = $newTopExtractDir
+                      $changed = $true
+                  }
+              }
+
               return $changed
           }
 
