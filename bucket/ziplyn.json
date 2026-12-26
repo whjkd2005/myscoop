@@ -16,7 +16,7 @@
             "url": "https://github.com/Astral-Yang/ziplyn/releases/download/v1.1.0/Ziplyn-1.1.0-windows-x64-portable.zip"
         }
     },
-    "extract_dir": "ziplyn-1.0.9-windows-x64",
+    "extract_dir": "ziplyn-1.1.0-windows-x64",
     "bin": [
         "ziplyn.exe",
         "ziplark.exe",
