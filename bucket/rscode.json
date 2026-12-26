@@ -1,11 +1,11 @@
 {
-    "version": "1.151.0.5",
+    "version": "1.151.0.6",
     "description": "RSCode：用 Rust 重写的 Visual Studio Code，兼容 VS Code 的设置、快捷键与扩展（GPUI + Bun）",
     "homepage": "https://github.com/rokartur/rscode",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.5/RSCode-1.151.0.5-win32-x64.zip"
+            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-win32-x64.zip"
         }
     },
     "bin": "bin\\rscode.cmd",
