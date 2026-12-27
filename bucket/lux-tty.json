@@ -1,0 +1,41 @@
+{
+    "version": "0.1.0",
+    "description": "Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案）",
+    "homepage": "https://lux.vibo.sh",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.0/Lux.exe"
+        }
+    },
+    "bin": [
+        [
+            "Lux.exe",
+            "lux-tty"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Lux.exe",
+            "Lux"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Vib0/lux-tty"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Vib0/lux-tty/releases/download/v$version/Lux.exe"
+            }
+        }
+    },
+    "notes": [
+        "上游同时发 Lux-Setup.exe（Inno Setup，装到 %LOCALAPPDATA%\\Programs\\Lux）与便携版 Lux.exe（87,750,144 字节，单文件，无 zip）；本清单用便携版单 exe 直接落地 $dir，不需要 innosetup 解包，也没有 extract_dir。",
+        "配置目录在 %APPDATA%\\Lux\\config（hosts.toml、settings.toml、open.toml、found.toml、passwords.safe、themes\\），可用环境变量 TTY_CONFIG_DIR 改指向；放在安装目录之外，升级/卸载不丢，所以没有 persist。",
+        "X11 那一套（XWin.exe、Cygwin 依赖）在首次使用时从 exe 内嵌的包解到 %LOCALAPPDATA%\\Lux\\cache\\x11，密码保险箱的密钥在 %LOCALAPPDATA%\\Lux\\data\\safe.key（由 Windows 当前用户凭证加密），同样不在安装目录内。",
+        "应用默认每天查一次更新并原地替换 Lux.exe；用 Scoop 管版本时请在 设置 里关掉「Look for updates every day」，改用 scoop update lux-tty，避免 Scoop 记录与磁盘实际版本对不上。",
+        "Windows 资产未做代码签名，首次启动会弹 SmartScreen：点「更多信息」→「仍要运行」。上游只发 64bit（Lux.exe 是 PE32+ / x86-64），另有 macOS dmg 与 Linux deb/tar.gz，本清单只覆盖 64bit。",
+        "按本桶策略省略 hash；需要校验可对照 Release 的 SHA256SUMS 或 update.toml 里的 sha256（0.1.0 为 81614414cf315c104e19d7ce23e35edcb2450f1424e583223ef87f438015a6bf）。"
+    ]
+}
