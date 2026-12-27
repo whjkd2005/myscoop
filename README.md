@@ -2,7 +2,7 @@
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
-| arcmd | 0.9.5 | ArcMD：开源 Markdown 编辑器（原生 MyGo） |
+| arcmd | 1.0.0 | ArcMD：开源 Markdown 编辑器（原生 MyGo） |
 | argus | 0.9.2 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
 | Arke | 0.15.1 | A file explorer for Windows that never freezes |
 | astragram | 7.5.3.8 | An enhanced version of a modern and aesthetically pleasing Telegram client |
@@ -15,22 +15,22 @@
 | finallyshell | 0.6.0 | 原生 SSH/SFTP 桌面客户端，采用类似 FinalShell 的布局 |
 | gtweak | 5.5.9 | Portable tool for Windows setup, optimization and customization |
 | hydra | 1.2.0 | A fast, resilient, multi-source file retriever and download engine. |
-| iris | 0.0.62 | Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS） |
-| lux-tty | 0.1.0 | Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案） |
-| markstack | 1.2.23 | 墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先） |
+| iris | 0.0.65 | Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS） |
+| lux-tty | 0.1.1 | Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案） |
+| markstack | 1.2.24 | 墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先） |
 | md3Music | 6.5.0 | 基于酷狗音乐 API 的 Material 3 音乐播放器 |
 | melodia | 2.7.2 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
 | misterdownloadmanager | 0.6.1 | Open-source download manager for Windows |
 | moekoe-music | 1.7.4 | 一款开源简洁高颜值的酷狗第三方客户端 / An open-source, concise, and aesthetically pleasing third-party client for KuGou |
 | morz | 0.2.0 | Markdown knowledge management editor with bidirectional links and knowledge graph |
-| motty | 0.5.10 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
+| motty | 0.5.11 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
 | mpv-yaozhi | 1.1.7-2 | mpv-Yaozhi 高画质中文交互整合版 mpv 播放器 |
-| mydouyin | 0.3.40 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
+| mydouyin | 0.3.41 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
 | mygo-music | 0.1.27 | 原生桌面音乐播放器，支持通过插件扩展音乐服务 |
-| MyPlayerGO | 0.2.1 | MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单 |
+| MyPlayerGO | 0.2.2 | MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单 |
 | nomo | 0.8.2 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
 | omp-studio | 0.2.22 | OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi) |
-| pebrel | 2.7.0 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
+| pebrel | 2.7.1 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
 | quillite-markdown | 3.5.0 | 轻量、本地优先的 Markdown 阅读器与编辑器 |
 | reims-go | 0.3.1 | Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu） |
 | rscode | 1.151.0.6 | RSCode：用 Rust 重写的 Visual Studio Code，兼容 VS Code 的设置、快捷键与扩展（GPUI + Bun） |
@@ -45,7 +45,7 @@
 | TurboBrowser | 158.0.8127.96 | Turbo Browser |
 | vellora | 0.6.1 | A Markdown reader and editor for Windows and Linux |
 | vivapad | 1.2.5 | 轻量、快速的跨平台原生文本与日志编辑器 |
-| Winc | 0.3.1030 | A lighter, faster, more comfortable desktop editor |
+| Winc | 0.4.0 | A lighter, faster, more comfortable desktop editor |
 | winhance | 26.12.20 | Windows debloat, optimization and customization utility |
 | winshun | 0.99.29 | Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索 |
 | YesPlayMusic | 3.2.0 | 高颜值的第三方网易云音乐播放器 |
