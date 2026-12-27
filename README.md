@@ -21,7 +21,7 @@
 | melodia | 2.7.2 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
 | misterdownloadmanager | 0.6.1 | Open-source download manager for Windows |
 | moekoe-music | 1.7.4 | 一款开源简洁高颜值的酷狗第三方客户端 / An open-source, concise, and aesthetically pleasing third-party client for KuGou |
-| morz | 0.1.23 | Markdown knowledge management editor with bidirectional links and knowledge graph |
+| morz | 0.2.0 | Markdown knowledge management editor with bidirectional links and knowledge graph |
 | motty | 0.5.10 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
 | mpv-yaozhi | 1.1.7-2 | mpv-Yaozhi 高画质中文交互整合版 mpv 播放器 |
 | mydouyin | 0.3.40 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
@@ -46,8 +46,8 @@
 | vivapad | 1.2.5 | 轻量、快速的跨平台原生文本与日志编辑器 |
 | Winc | 0.3.1030 | A lighter, faster, more comfortable desktop editor |
 | winhance | 26.12.20 | Windows debloat, optimization and customization utility |
-| winshun | 0.99.28 | Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索 |
+| winshun | 0.99.29 | Win顺 (WinShun): instant file, folder and content search ｜ 文件、文件夹与内容搜索 |
 | YesPlayMusic | 3.2.0 | 高颜值的第三方网易云音乐播放器 |
-| yourown-live | 0.1.26 | 跨平台直播观看平台，支持虎牙 / 斗鱼 / B站 / 抖音，纯净直连无广告 |
-| yuyue | 0.3.1 | 语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地） |
+| yourown-live | 0.1.27 | 跨平台直播观看平台，支持虎牙 / 斗鱼 / B站 / 抖音，纯净直连无广告 |
+| yuyue | 0.3.2 | 语阅 Yuyue：读书、听书的本地阅读器（WinUI 3 / .NET；支持 EPUB / PDF / TXT / MOBI / AZW3 与有声书，书和笔记都保存在本地） |
 | ziplyn | 1.1.1 | Ziplyn：轻量跨平台的 Rust 原生桌面压缩包管理器，基于 Ziplark 多格式引擎与 CPUI 纯 CPU 渲染（零 WebView） |
