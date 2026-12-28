@@ -1,4 +1,4 @@
-## 应用清单（共 50 个）
+## 应用清单（共 51 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -31,6 +31,7 @@
 | nomo | 0.8.2 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
 | omp-studio | 0.2.22 | OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi) |
 | pebrel | 2.7.1 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
+| plumewipe | 1.3.0 | 轻量的 Windows 软件卸载与深度残留清理工具，macOS 质感界面 |
 | quillite-markdown | 3.5.0 | 轻量、本地优先的 Markdown 阅读器与编辑器 |
 | reims-go | 0.3.1 | Reims-Go：在 x64 Windows 上运行带 GPU 加速（Vulkan→Metal）的 macOS 虚拟机的一体化启动器（Go + Wails，集成 reims-vgpu） |
 | rscode | 1.151.0.6 | RSCode：用 Rust 重写的 Visual Studio Code，兼容 VS Code 的设置、快捷键与扩展（GPUI + Bun） |
