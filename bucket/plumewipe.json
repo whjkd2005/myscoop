@@ -1,0 +1,23 @@
+{
+  "version": "1.3.0",
+  "description": "轻量的 Windows 软件卸载与深度残留清理工具，macOS 质感界面",
+  "homepage": "https://github.com/sunshineBoy-code/plumewipe",
+  "license": "MIT",
+  "url": "https://github.com/sunshineBoy-code/plumewipe/releases/download/v1.3.0/Plumewipe.exe",
+  "bin": "Plumewipe.exe",
+  "shortcuts": [
+    [
+      "Plumewipe.exe",
+      "净卸 Plumewipe"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "url": "https://github.com/sunshineBoy-code/plumewipe/releases/download/v$version/Plumewipe.exe"
+  },
+  "notes": [
+    "exe 内嵌清单声明了 requireAdministrator：普通权限终端里跑 plumewipe 会被 UAC 拦下（错误 740），请用开始菜单快捷方式启动，或在管理员终端里运行。",
+    "程序自带的“检测更新”会下载上游 NSIS 安装包（*-setup.exe）并装到 %LOCALAPPDATA%\\Programs\\Plumewipe，与 Scoop 目录并存；升级请用 scoop update plumewipe。",
+    "界面依赖 Edge WebView2 Runtime，Win10 1803 以下需先安装。"
+  ]
+}
