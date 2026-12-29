@@ -1,11 +1,11 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": "Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案）",
     "homepage": "https://lux.vibo.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.2/Lux.exe"
+            "url": "https://github.com/Vib0/lux-tty/releases/download/v0.1.3/Lux.exe"
         }
     },
     "bin": [

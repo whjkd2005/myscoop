@@ -1,31 +1,31 @@
 {
-  "version": "0.3.5",
-  "description": "原生 Rust + Direct2D 的 Windows 任务管理器，集成内存清理、文件占用排查、桌面浮窗与历史回溯",
-  "homepage": "https://github.com/XingLingQAQ/Velt",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/XingLingQAQ/Velt/releases/download/v0.3.5/velt-v0.3.5-x64.exe#/velt.exe"
-    }
-  },
-  "bin": "velt.exe",
-  "shortcuts": [
-    [
-      "velt.exe",
-      "Velt"
-    ]
-  ],
-  "checkver": "github",
-  "autoupdate": {
+    "version": "0.4.0",
+    "description": "原生 Rust + Direct2D 的 Windows 任务管理器，集成内存清理、文件占用排查、桌面浮窗与历史回溯",
+    "homepage": "https://github.com/XingLingQAQ/Velt",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/XingLingQAQ/Velt/releases/download/v$version/velt-v$version-x64.exe#/velt.exe"
-      }
-    }
-  },
-  "notes": [
-    "便携版不注册卸载项、不接管默认任务管理器；要用 IFEO 接管、开机自启或安装内嵌服务，请用上游 setup 安装，别用这个包。",
-    "应用内“一键更新”会原地覆盖 exe 且自带 SHA-256 校验，Scoop 记录的版本号不会跟着变；升级请用 scoop update velt。",
-    "配置与历史在 %APPDATA%\\Velt，不在 Scoop 目录里，升级不会丢。"
-  ]
+        "64bit": {
+            "url": "https://github.com/XingLingQAQ/Velt/releases/download/v0.4.0/velt-v0.4.0-x64.exe#/velt.exe"
+        }
+    },
+    "bin": "velt.exe",
+    "shortcuts": [
+        [
+            "velt.exe",
+            "Velt"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/XingLingQAQ/Velt/releases/download/v$version/velt-v$version-x64.exe#/velt.exe"
+            }
+        }
+    },
+    "notes": [
+        "便携版不注册卸载项、不接管默认任务管理器；要用 IFEO 接管、开机自启或安装内嵌服务，请用上游 setup 安装，别用这个包。",
+        "应用内“一键更新”会原地覆盖 exe 且自带 SHA-256 校验，Scoop 记录的版本号不会跟着变；升级请用 scoop update velt。",
+        "配置与历史在 %APPDATA%\\Velt，不在 Scoop 目录里，升级不会丢。"
+    ]
 }
