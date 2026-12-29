@@ -3,7 +3,7 @@
 | Name | Version | Description |
 | :--- | :--- | :--- |
 | arcmd | 1.0.2 | ArcMD：开源 Markdown 编辑器（原生 MyGo） |
-| argus | 0.10.0 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| argus | 0.10.1 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
 | Arke | 0.15.2 | A file explorer for Windows that never freezes |
 | astragram | 7.5.3.8 | An enhanced version of a modern and aesthetically pleasing Telegram client |
 | bilibili-downloader | 0.9.0 | BiliFlow（bilibili-downloader）：B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕与弹幕（Python + PySide6） |
@@ -14,18 +14,18 @@
 | easytier-eui | 3.0.020701 | EasyTier EUI - EasyTier graphical user interface |
 | finallyshell | 0.6.0 | 原生 SSH/SFTP 桌面客户端，采用类似 FinalShell 的布局 |
 | gtweak | 5.5.9 | Portable tool for Windows setup, optimization and customization |
-| hydra | 1.2.0 | A fast, resilient, multi-source file retriever and download engine. |
+| hydra | 2.0.0 | A fast, resilient, multi-source file retriever and download engine. |
 | iris | 0.0.67 | Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS） |
 | lux-tty | 0.1.3 | Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案） |
 | markstack | 1.2.25 | 墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先） |
 | md3Music | 6.5.0 | 基于酷狗音乐 API 的 Material 3 音乐播放器 |
-| melodia | 2.7.2 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
+| melodia | 2.8.0 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
 | misterdownloadmanager | 0.6.1 | Open-source download manager for Windows |
 | moekoe-music | 1.7.4 | 一款开源简洁高颜值的酷狗第三方客户端 / An open-source, concise, and aesthetically pleasing third-party client for KuGou |
-| morz | 0.2.1 | Markdown knowledge management editor with bidirectional links and knowledge graph |
-| motty | 0.5.18 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
+| morz | 0.2.2 | Markdown knowledge management editor with bidirectional links and knowledge graph |
+| motty | 0.5.19 | Native SSH client with SFTP, port forwarding, VNC/RDP, AI assistant and MCP |
 | mpv-yaozhi | 1.1.7-2 | mpv-Yaozhi 高画质中文交互整合版 mpv 播放器 |
-| mydouyin | 0.3.43 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
+| mydouyin | 0.3.44 | 开源原生抖音及红果短剧桌面客户端（Go + MyGo，非 Electron；七合一视频模式） |
 | mygo-music | 0.1.27 | 原生桌面音乐播放器，支持通过插件扩展音乐服务 |
 | MyPlayerGO | 0.2.3 | MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单 |
 | nomo | 0.8.3 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
