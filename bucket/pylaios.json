@@ -1,0 +1,33 @@
+{
+  "version": "0.1.1",
+  "description": "原生 Rust + GPUI 的 Windows 应用选择器与本地意图路由，零 UAC、纯 HKCU 集成",
+  "homepage": "https://github.com/XingLingQAQ/Pylaios",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/XingLingQAQ/Pylaios/releases/download/v0.1.1/pylaios-v0.1.1-x64.exe#/pylaios.exe"
+    }
+  },
+  "bin": "pylaios.exe",
+  "shortcuts": [
+    [
+      "pylaios.exe",
+      "Pylaios"
+    ]
+  ],
+  "persist": "data",
+  "pre_install": "New-Item -ItemType File -Path \"$dir\\.portable\" -Force | Out-Null",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/XingLingQAQ/Pylaios/releases/download/v$version/pylaios-v$version-x64.exe#/pylaios.exe"
+      }
+    }
+  },
+  "notes": [
+    "已预置 .portable 标记，配置与 SQLite 索引落在 data 目录（由 Scoop persist 托管），升级不丢。",
+    "应用内 Update Center 拉的是上游 setup（默认装到 %LOCALAPPDATA%\\Programs\\Pylaios），在便携包里点它容易和 Scoop 目录打架；升级请用 scoop update pylaios。",
+    "若在应用里开了“接管打开方式”（HKCU COM）或自启，卸载前先关掉，或用 pylaios repair --restore-com 还原；Scoop 卸载不会替你撤销这些 HKCU 项。"
+  ]
+}
