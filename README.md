@@ -1,4 +1,4 @@
-## 应用清单（共 51 个）
+## 应用清单（共 52 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -45,6 +45,7 @@
 | super-clash | 1.7.2 | Super Clash：基于 Clash Verge Rev 与 Mihomo 内核的桌面分流客户端，可按应用与网站指定各自的网络出口（Tauri + Rust） |
 | TurboBrowser | 158.0.8127.96 | Turbo Browser |
 | vellora | 0.6.2 | A Markdown reader and editor for Windows and Linux |
+| velt | 0.3.5 | 原生 Rust + Direct2D 的 Windows 任务管理器，集成内存清理、文件占用排查、桌面浮窗与历史回溯 |
 | vivapad | 1.2.6 | 轻量、快速的跨平台原生文本与日志编辑器 |
 | Winc | 0.4.0 | A lighter, faster, more comfortable desktop editor |
 | winhance | 26.12.20 | Windows debloat, optimization and customization utility |
