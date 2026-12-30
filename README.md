@@ -16,7 +16,7 @@
 | gtweak | 5.5.9 | Portable tool for Windows setup, optimization and customization |
 | hydra | 2.0.0 | A fast, resilient, multi-source file retriever and download engine. |
 | iris | 0.0.67 | Iris：基于 mpv 的高性能照片/视频/音频播放器，GPUI 界面 + 原生自绘视频层，支持硬件解码、图片浏览、WebAssembly 插件（Windows / macOS） |
-| lux-tty | 0.1.3 | Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案） |
+| lux-tty | 0.1.4 | Lux：现代 SSH 终端与会话管理器，内置 SFTP、RDP、VNC 与 X11 转发（Rust + Ghostty 终端引擎，替代 MobaXterm 的免费开源方案） |
 | markstack | 1.2.26 | 墨栈 MarkStack：中文优先、中英双语的原生 Markdown 编辑器（Go + Viva，零 WebView、本地优先） |
 | md3Music | 6.5.0 | 基于酷狗音乐 API 的 Material 3 音乐播放器 |
 | melodia | 2.8.0 | Melodia：参考 Spotify UI 构建的现代化第三方音乐客户端，支持网易云与酷狗音源（Kotlin Multiplatform + Compose Desktop） |
