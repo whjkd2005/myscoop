@@ -1,11 +1,11 @@
 {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "description": "原生 Rust + Direct2D 的 Windows 任务管理器，集成内存清理、文件占用排查、桌面浮窗与历史回溯",
     "homepage": "https://github.com/XingLingQAQ/Velt",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XingLingQAQ/Velt/releases/download/v0.4.0/velt-v0.4.0-x64.exe#/velt.exe"
+            "url": "https://github.com/XingLingQAQ/Velt/releases/download/v0.4.1/velt-v0.4.1-x64.exe#/velt.exe"
         }
     },
     "bin": "velt.exe",
