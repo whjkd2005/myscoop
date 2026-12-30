@@ -1,108 +1,151 @@
 {
-    "version": "0.2.23",
-    "description": "OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi)",
-    "homepage": "https://github.com/the-snowpear/omp-studio",
-    "license": "MIT",
-    "depends": "7zip",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/the-snowpear/omp-studio/releases/download/v0.2.23/OMP-Studio-Setup-0.2.23-windows-x64.exe"
-        }
-    },
-    "installer": {
-        "script": [
-            "$tmp = Join-Path $dir 'tmp'",
-            "New-Item -ItemType Directory -Force -Path $tmp | Out-Null",
-            "$setup = Get-ChildItem -LiteralPath $dir -Filter 'OMP-Studio-Setup-*.exe' -File -ErrorAction SilentlyContinue | Select-Object -First 1",
-            "if (!$setup) { $setup = Get-ChildItem -LiteralPath $dir -Filter '*.exe' -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'OMP Studio.exe' } | Select-Object -First 1 }",
-            "if (!$setup) { throw 'installer exe not found in $dir' }",
-            "7z x $setup.FullName \"-o$tmp\" -y | Out-Null",
-            "$plugins = Join-Path $tmp '$PLUGINSDIR'",
-            "$app7z = Get-ChildItem -LiteralPath $plugins -Filter 'app-64.7z' -ErrorAction SilentlyContinue | Select-Object -First 1",
-            "if (!$app7z) { $app7z = Get-ChildItem -LiteralPath $tmp -Filter 'app-64.7z' -Recurse -Force -ErrorAction SilentlyContinue | Select-Object -First 1 }",
-            "if (!$app7z) { throw 'app-64.7z not found inside the installer' }",
-            "7z x $app7z.FullName \"-o$dir\" -y | Out-Null",
-            "Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue",
-            "Get-ChildItem -LiteralPath $dir -Filter 'OMP-Studio-Setup-*.exe' -File -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue"
-        ]
-    },
-    "bin": [
-        [
-            "OMP Studio.exe",
-            "omp-studio"
-        ]
-    ],
-    "shortcuts": [
-        [
-            "OMP Studio.exe",
-            "OMP Studio"
-        ]
-    ],
-    "persist": [
-        "dot-omp",
-        "appdata-omp-studio"
-    ],
-    "pre_install": [
-        "New-Item \"$persist_dir\\dot-omp\" -ItemType Directory -Force | Out-Null",
-        "New-Item \"$persist_dir\\appdata-omp-studio\" -ItemType Directory -Force | Out-Null"
-    ],
-    "post_install": [
-        "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR') -Recurse -Force -ErrorAction SilentlyContinue",
-        "Remove-Item -LiteralPath (Join-Path $dir '$R0') -Recurse -Force -ErrorAction SilentlyContinue",
-        "Remove-Item -LiteralPath (Join-Path $dir '[NSIS].nsi') -Force -ErrorAction SilentlyContinue",
-        "$omp = \"$env:USERPROFILE\\.omp\"",
-        "$target = \"$persist_dir\\dot-omp\"",
-        "if (!(Test-Path $target)) { New-Item -ItemType Directory -Force -Path $target | Out-Null }",
-        "Write-Host \"Link .omp -> $target\"",
-        "if (Test-Path $omp) {",
-        "    $item = Get-Item $omp -Force",
-        "    $isLink = [bool]($item.Attributes -band [IO.FileAttributes]::ReparsePoint)",
-        "    if ($isLink) {",
-        "        Write-Host '.omp is already a junction, skip'",
-        "    } else {",
-        "        Write-Host 'Migrating existing .omp -> scoop persist...'",
-        "        Copy-Item \"$omp\\*\" $target -Recurse -Force -ErrorAction SilentlyContinue",
-        "        Remove-Item $omp -Recurse -Force",
-        "        New-Item -ItemType Junction -Path $omp -Target $target | Out-Null",
-        "    }",
-        "} else {",
-        "    New-Item -ItemType Junction -Path $omp -Target $target | Out-Null",
-        "}",
-        "$studio = \"$env:APPDATA\\omp-studio\"",
-        "$studioTarget = \"$persist_dir\\appdata-omp-studio\"",
-        "if (!(Test-Path $studioTarget)) { New-Item -ItemType Directory -Force -Path $studioTarget | Out-Null }",
-        "Write-Host \"Link omp-studio AppData -> $studioTarget\"",
-        "if (Test-Path $studio) {",
-        "    $item = Get-Item $studio -Force",
-        "    $isLink = [bool]($item.Attributes -band [IO.FileAttributes]::ReparsePoint)",
-        "    if ($isLink) {",
-        "        Write-Host 'omp-studio AppData is already a junction, skip'",
-        "    } else {",
-        "        Write-Host 'Migrating existing omp-studio AppData -> scoop persist...'",
-        "        Copy-Item \"$studio\\*\" $studioTarget -Recurse -Force -ErrorAction SilentlyContinue",
-        "        Remove-Item $studio -Recurse -Force",
-        "        New-Item -ItemType Junction -Path $studio -Target $studioTarget | Out-Null",
-        "    }",
-        "} else {",
-        "    New-Item -ItemType Junction -Path $studio -Target $studioTarget | Out-Null",
-        "}"
-    ],
-    "uninstaller": {
-        "script": [
-            "$omp = \"$env:USERPROFILE\\.omp\"",
-            "if (Test-Path $omp) { $i = Get-Item $omp -Force; if ([bool]($i.Attributes -band [IO.FileAttributes]::ReparsePoint)) { [System.IO.Directory]::Delete($omp, $false) } }",
-            "$studio = \"$env:APPDATA\\omp-studio\"",
-            "if (Test-Path $studio) { $i = Get-Item $studio -Force; if ([bool]($i.Attributes -band [IO.FileAttributes]::ReparsePoint)) { [System.IO.Directory]::Delete($studio, $false) } }"
-        ]
-    },
-    "checkver": {
-        "github": "https://github.com/the-snowpear/omp-studio"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/the-snowpear/omp-studio/releases/download/v$version/OMP-Studio-Setup-$version-windows-x64.exe"
-            }
-        }
+  "version": "0.2.23",
+  "description": "OMP Studio——oh-my-pi 编码代理的桌面工作台（多窗口会话、子代理、Git、终端、浏览器、MCP 与 SSH）",
+  "homepage": "https://github.com/the-snowpear/omp-studio",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/the-snowpear/omp-studio/releases/download/v0.2.23/OMP-Studio-Setup-0.2.23-windows-x64.exe"
     }
+  },
+  "bin": [
+    [
+      "OMP Studio.exe",
+      "omp-studio"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "OMP Studio.exe",
+      "OMP Studio"
+    ]
+  ],
+  "persist": [
+    "dot-omp",
+    "appdata-omp-studio"
+  ],
+  "installer": {
+    "script": [
+      "$tmp = Join-Path $dir 'tmp'",
+      "New-Item -ItemType Directory -Force -Path $tmp | Out-Null",
+      "$setup = Get-ChildItem -LiteralPath $dir -Filter 'OMP-Studio-Setup-*.exe' -File -ErrorAction SilentlyContinue | Select-Object -First 1",
+      "if (!$setup) { $setup = Get-ChildItem -LiteralPath $dir -Filter '*.exe' -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'OMP Studio.exe' } | Select-Object -First 1 }",
+      "if (!$setup) { throw 'installer exe not found in $dir' }",
+      "7z x $setup.FullName \"-o$tmp\" -y | Out-Null",
+      "$plugins = Join-Path $tmp '$PLUGINSDIR'",
+      "$app7z = Get-ChildItem -LiteralPath $plugins -Filter 'app-64.7z' -ErrorAction SilentlyContinue | Select-Object -First 1",
+      "if (!$app7z) { $app7z = Get-ChildItem -LiteralPath $tmp -Filter 'app-64.7z' -Recurse -Force -ErrorAction SilentlyContinue | Select-Object -First 1 }",
+      "if (!$app7z) { throw 'app-64.7z not found inside the installer' }",
+      "7z x $app7z.FullName \"-o$dir\" -y | Out-Null",
+      "Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue",
+      "Get-ChildItem -LiteralPath $dir -Filter 'OMP-Studio-Setup-*.exe' -File -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue"
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "$omp = \"$env:USERPROFILE\\.omp\"",
+      "if (Test-Path $omp) { $i = Get-Item $omp -Force; if ([bool]($i.Attributes -band [IO.FileAttributes]::ReparsePoint)) { [System.IO.Directory]::Delete($omp, $false) } }",
+      "$studio = \"$env:APPDATA\\omp-studio\"",
+      "if (Test-Path $studio) { $i = Get-Item $studio -Force; if ([bool]($i.Attributes -band [IO.FileAttributes]::ReparsePoint)) { [System.IO.Directory]::Delete($studio, $false) } }",
+      "$liveRoot = Join-Path (Join-Path $env:LOCALAPPDATA 'omp-studio') 'runtimes'",
+      "$marker = Join-Path $liveRoot 'scoop-seeded.txt'",
+      "if (Test-Path $marker) {",
+      "$seeded = @(Get-Content -LiteralPath $marker | Where-Object { $_ } | Select-Object -Unique)",
+      "$liveCurrent = Join-Path $liveRoot 'current.json'",
+      "$curVer = ''",
+      "if (Test-Path $liveCurrent) { try { $curVer = (Get-Content -LiteralPath $liveCurrent -Raw | ConvertFrom-Json).runtimeVersion } catch { $curVer = '' } }",
+      "foreach ($v in $seeded) { Remove-Item -LiteralPath (Join-Path (Join-Path $liveRoot 'versions') $v) -Recurse -Force -ErrorAction SilentlyContinue }",
+      "if ($curVer -and ($seeded -contains $curVer)) { Remove-Item -LiteralPath $liveCurrent -Force -ErrorAction SilentlyContinue }",
+      "Remove-Item -LiteralPath $marker -Force -ErrorAction SilentlyContinue",
+      "}"
+    ]
+  },
+  "pre_install": [
+    "New-Item \"$persist_dir\\dot-omp\" -ItemType Directory -Force | Out-Null",
+    "New-Item \"$persist_dir\\appdata-omp-studio\" -ItemType Directory -Force | Out-Null"
+  ],
+  "post_install": [
+    "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR') -Recurse -Force -ErrorAction SilentlyContinue",
+    "Remove-Item -LiteralPath (Join-Path $dir '$R0') -Recurse -Force -ErrorAction SilentlyContinue",
+    "Remove-Item -LiteralPath (Join-Path $dir '[NSIS].nsi') -Force -ErrorAction SilentlyContinue",
+    "$omp = \"$env:USERPROFILE\\.omp\"",
+    "$target = \"$persist_dir\\dot-omp\"",
+    "if (!(Test-Path $target)) { New-Item -ItemType Directory -Force -Path $target | Out-Null }",
+    "Write-Host \"Link .omp -> $target\"",
+    "if (Test-Path $omp) {",
+    "    $item = Get-Item $omp -Force",
+    "    $isLink = [bool]($item.Attributes -band [IO.FileAttributes]::ReparsePoint)",
+    "    if ($isLink) {",
+    "        Write-Host '.omp is already a junction, skip'",
+    "    } else {",
+    "        Write-Host 'Migrating existing .omp -> scoop persist...'",
+    "        Copy-Item \"$omp\\*\" $target -Recurse -Force -ErrorAction SilentlyContinue",
+    "        Remove-Item $omp -Recurse -Force",
+    "        New-Item -ItemType Junction -Path $omp -Target $target | Out-Null",
+    "    }",
+    "} else {",
+    "    New-Item -ItemType Junction -Path $omp -Target $target | Out-Null",
+    "}",
+    "$studio = \"$env:APPDATA\\omp-studio\"",
+    "$studioTarget = \"$persist_dir\\appdata-omp-studio\"",
+    "if (!(Test-Path $studioTarget)) { New-Item -ItemType Directory -Force -Path $studioTarget | Out-Null }",
+    "Write-Host \"Link omp-studio AppData -> $studioTarget\"",
+    "if (Test-Path $studio) {",
+    "    $item = Get-Item $studio -Force",
+    "    $isLink = [bool]($item.Attributes -band [IO.FileAttributes]::ReparsePoint)",
+    "    if ($isLink) {",
+    "        Write-Host 'omp-studio AppData is already a junction, skip'",
+    "    } else {",
+    "        Write-Host 'Migrating existing omp-studio AppData -> scoop persist...'",
+    "        Copy-Item \"$studio\\*\" $studioTarget -Recurse -Force -ErrorAction SilentlyContinue",
+    "        Remove-Item $studio -Recurse -Force",
+    "        New-Item -ItemType Junction -Path $studio -Target $studioTarget | Out-Null",
+    "    }",
+    "} else {",
+    "    New-Item -ItemType Junction -Path $studio -Target $studioTarget | Out-Null",
+    "}",
+    "$seedRoot = Join-Path (Join-Path $dir 'runtime') 'versions'",
+    "$seed = Get-ChildItem -LiteralPath $seedRoot -Directory -ErrorAction SilentlyContinue | Sort-Object Name -Descending | Select-Object -First 1",
+    "if ($null -ne $seed) {",
+    "$liveRoot = Join-Path (Join-Path $env:LOCALAPPDATA 'omp-studio') 'runtimes'",
+    "$liveVersions = Join-Path $liveRoot 'versions'",
+    "$liveCurrent = Join-Path $liveRoot 'current.json'",
+    "$curVer = ''",
+    "if (Test-Path $liveCurrent) { try { $curVer = (Get-Content -LiteralPath $liveCurrent -Raw | ConvertFrom-Json).runtimeVersion } catch { $curVer = '' } }",
+    "$needSeed = $true",
+    "if ($curVer -and (Test-Path (Join-Path $liveVersions $curVer))) {",
+    "$seedCore = [version]($seed.Name -replace '-.*$', '')",
+    "$curCore = [version]($curVer -replace '-.*$', '')",
+    "$seedPre = [int]([regex]::Match($seed.Name, '(\\d+)$').Groups[1].Value)",
+    "$curPre = [int]([regex]::Match($curVer, '(\\d+)$').Groups[1].Value)",
+    "if ($curCore -gt $seedCore) { $needSeed = $false }",
+    "elseif ($curCore -eq $seedCore -and $curPre -ge $seedPre) { $needSeed = $false }",
+    "}",
+    "if ($needSeed) {",
+    "New-Item -ItemType Directory -Force -Path $liveVersions | Out-Null",
+    "Copy-Item -LiteralPath $seed.FullName -Destination $liveVersions -Recurse -Force",
+    "$record = [ordered]@{ runtimeVersion = $seed.Name; activatedAt = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ss.fffZ') }",
+    "if ($curVer -and $curVer -ne $seed.Name) { $record['previousRuntimeVersion'] = $curVer }",
+    "$record | ConvertTo-Json -Compress | Set-Content -LiteralPath $liveCurrent -Encoding UTF8",
+    "Add-Content -LiteralPath (Join-Path $liveRoot 'scoop-seeded.txt') -Value $seed.Name -Encoding UTF8",
+    "Write-Host \"OMP Runtime $($seed.Name) 已就位，首启不再下载\"",
+    "} else { Write-Host \"OMP Runtime $curVer 已是同等或更新版本，保留不动\" }",
+    "}"
+  ],
+  "checkver": {
+    "github": "https://github.com/the-snowpear/omp-studio"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/the-snowpear/omp-studio/releases/download/v$version/OMP-Studio-Setup-$version-windows-x64.exe"
+      }
+    }
+  },
+  "notes": [
+    "包内 Setup 已内嵌 Runtime 19.8.14-studio.11 与验签公钥（runtime\\ + runtime-keys\\）；post_install 会把这份已内嵌的种子灌进 %LOCALAPPDATA%\\omp-studio\\runtimes 并写 current.json，首启直接用，不再去 GitHub 拉 400MB 的 Runtime zip。",
+    "已有的活体 Runtime 若版本更高则保留不动；脚本只在「没有 current.json / 目录缺失 / 种子更新」时接管，并在 scoop-seeded.txt 里记账。",
+    "profile 状态（%APPDATA%\\omp-studio）与 ~\\.omp 通过 persist 托管；卸载只回收清单自己灌的 Runtime 版本，用户数据留在 persist。"
+  ],
+  "depends": "7zip"
 }
