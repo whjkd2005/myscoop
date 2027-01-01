@@ -1,11 +1,11 @@
 {
-    "version": "0.4.0",
+    "version": "0.4.408",
     "description": "A lighter, faster, more comfortable desktop editor",
     "homepage": "https://winc.si",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.4.0/Winc-0.4.0-windows-x64-portable.zip"
+            "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.4.408/Winc-0.4.408-windows-x64-portable.zip"
         }
     },
     "bin": [
