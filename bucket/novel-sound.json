@@ -1,0 +1,72 @@
+{
+  "version": "1.0.209",
+  "description": "「什锦铺」免费开源内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定（Flutter UI + Rust 核心，无广告）",
+  "homepage": "https://github.com/ch6vip/novel-sound",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/ch6vip/novel-sound/releases/download/v1.0.209/fqapp-windows-v1.0.209.zip"
+    }
+  },
+  "bin": [
+    [
+      "fqapp.exe",
+      "fqapp"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "fqapp.exe",
+      "什锦铺"
+    ]
+  ],
+  "persist": [
+    "com.fqapp"
+  ],
+  "uninstaller": {
+    "script": [
+      "Get-Process -Name 'fqapp','fq_plugin_host' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue",
+      "Start-Sleep -Seconds 2",
+      "$data = \"$env:APPDATA\\com.fqapp\"",
+      "if (Test-Path $data) { $i = Get-Item $data -Force; if ([bool]($i.Attributes -band [IO.FileAttributes]::ReparsePoint)) { [System.IO.Directory]::Delete($data, $false) } }"
+    ]
+  },
+  "pre_install": [
+    "New-Item \"$persist_dir\\com.fqapp\" -ItemType Directory -Force | Out-Null"
+  ],
+  "post_install": [
+    "$data = \"$env:APPDATA\\com.fqapp\"",
+    "$dataTarget = \"$persist_dir\\com.fqapp\"",
+    "if (!(Test-Path $dataTarget)) { New-Item -ItemType Directory -Force -Path $dataTarget | Out-Null }",
+    "Write-Host \"Link com.fqapp AppData -> $dataTarget\"",
+    "if (Test-Path $data) {",
+    "    $item = Get-Item $data -Force",
+    "    $isLink = [bool]($item.Attributes -band [IO.FileAttributes]::ReparsePoint)",
+    "    if ($isLink) {",
+    "        Write-Host 'com.fqapp is already a junction, skip'",
+    "    } else {",
+    "        Write-Host 'Migrating existing com.fqapp -> scoop persist...'",
+    "        Copy-Item \"$data\\*\" $dataTarget -Recurse -Force -ErrorAction SilentlyContinue",
+    "        Remove-Item $data -Recurse -Force",
+    "        New-Item -ItemType Junction -Path $data -Target $dataTarget | Out-Null",
+    "    }",
+    "} else {",
+    "    New-Item -ItemType Junction -Path $data -Target $dataTarget | Out-Null",
+    "}"
+  ],
+  "checkver": {
+    "github": "https://github.com/ch6vip/novel-sound"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/ch6vip/novel-sound/releases/download/v$version/fqapp-windows-v$version.zip"
+      }
+    }
+  },
+  "notes": [
+    "数据目录为 %APPDATA%\\com.fqapp（内含 fqapp Desktop\\hive 书架/进度/缓存、logs 与 DPAPI 加密的 secure_keys/flutter_secure_storage.dat）；post_install 会把它 junction 到 persist，卸载只拆 junction、数据保留。",
+    "本清单跟踪正式版扁平 zip（fqapp.exe + data\\）。preview 标签下的 fqapp-windows-portable-* 是预发布的 versions\\A 槽位启动器（带 slot.signed 自校验/自更新机制），不适合 Scoop 托管，有意不采用。",
+    "官方网页导入功能依赖系统 WebView2 Runtime（可选）；Windows 版不支持系统朗读，请用应用内智能朗读。"
+  ]
+}
