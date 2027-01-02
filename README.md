@@ -1,4 +1,4 @@
-## 应用清单（共 53 个）
+## 应用清单（共 54 个）
 
 | Name | Version | Description |
 | :--- | :--- | :--- |
@@ -29,6 +29,7 @@
 | mygo-music | 0.1.27 | 原生桌面音乐播放器，支持通过插件扩展音乐服务 |
 | MyPlayerGO | 0.2.6 | MyPlayerGO：开箱即用的桌面播放器与海报墙媒体库，基于 mpv，支持 SMB / WebDAV / NFS / SFTP / FTP 与 Jellyfin / Emby / Plex，支持双层杜比视界与蓝光原盘菜单 |
 | nomo | 0.8.3 | Nomo 是一款所见即所得、即时渲染、无干扰的 Markdown 编辑器 |
+| novel-sound | 1.0.209 | 「什锦铺」免费开源内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定（Flutter UI + Rust 核心，无广告） |
 | omp-studio | 0.2.23 | OMP Studio - Oh My Pi Studio (desktop console for oh-my-pi) |
 | pebrel | 2.7.3 | AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、会话持久化、分屏和 AI CLI 工作流 |
 | plumewipe | 1.3.0 | 轻量的 Windows 软件卸载与深度残留清理工具，macOS 质感界面 |
