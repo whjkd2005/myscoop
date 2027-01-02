@@ -1,11 +1,11 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "ArcMD：开源 Markdown 编辑器（原生 MyGo）",
     "homepage": "https://arcmd.wl.do",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ciao1019/ArcMD/releases/download/v1.0.3/arcmd-1.0.3-windows-amd64.zip"
+            "url": "https://github.com/Ciao1019/ArcMD/releases/download/v1.0.4/arcmd-1.0.4-windows-amd64.zip"
         }
     },
     "bin": "ArcMD.exe",
